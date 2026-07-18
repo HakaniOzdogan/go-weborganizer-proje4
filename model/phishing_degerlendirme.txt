@@ -1,0 +1,59 @@
+PHISHING DEDEKTORU — URL-sozluksel ozellik modeli (HistGradientBoosting)
+=================================================================
+Egitim: 33368 | Test: 8342
+ROC-AUC: 0.9263
+
+--- Esik=0.5 (varsayilan) ---
+              precision    recall  f1-score   support
+
+       Diger      0.962     0.984     0.973      7163
+    Phishing      0.889     0.763     0.822      1179
+
+    accuracy                          0.953      8342
+   macro avg      0.926     0.874     0.897      8342
+weighted avg      0.952     0.953     0.952      8342
+
+--- Esik=0.7679 (F1-maksimum, uretimde kullanilacak) ---
+              precision    recall  f1-score   support
+
+       Diger      0.960     0.997     0.978      7163
+    Phishing      0.978     0.746     0.847      1179
+
+    accuracy                          0.962      8342
+   macro avg      0.969     0.872     0.912      8342
+weighted avg      0.962     0.962     0.960      8342
+
+
+Yanlis pozitifler (test setinde phishing sanilan ama olmayan, ilk 15):
+  developer.paypal.com
+  developer.twitch.tv
+  bit2021.com
+  developer.zendesk.com
+  finance.yahoo.com
+  380muhendislik.com.tr
+  podcasts.apple.com
+  bet365735.com
+  developer.samsung.com
+  developer.apple.com
+  turkcellmuzik.turkcell.com.tr
+  developers.google.com
+  apiportal.akbank.com
+  docs.aws.amazon.com
+  developer.chrome.com
+
+Yanlis negatifler (kacirilan gercek phishing, ilk 15):
+  web3developmentdailyjt.info
+  ringmarketing.net
+  saltco.biz
+  ulse24.com
+  zamnaplay.net
+  shunsasaguri.net
+  grandmism.com
+  instahram.zzz.com.ua
+  metamedconnect.com
+  minetoday.info
+  dtasjc.com
+  australianamericanracing.com
+  dailyoutletstore.shop
+  betterfight.org
+  veltrixvectorforge.com

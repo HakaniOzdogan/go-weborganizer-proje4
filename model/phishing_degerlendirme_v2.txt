@@ -1,0 +1,98 @@
+PHISHING DEDEKTORU v2 — birlesik model (XGBoost: lexical + char n-gram + WHOIS + SSL)
+===========================================================================
+Egitim: 33368 | Test: 8342
+5-katli CV AUC: 0.9716 (+-0.0020)
+Test AUC: 0.9687
+
+--- Esik=0.5 (varsayilan) ---
+              precision    recall  f1-score   support
+
+       Diger      0.978     0.972     0.975      7156
+    Phishing      0.836     0.865     0.850      1186
+
+    accuracy                          0.957      8342
+   macro avg      0.907     0.918     0.912      8342
+weighted avg      0.957     0.957     0.957      8342
+
+--- Esik=0.8172 (F1-maks, uretimde kullanilacak) ---
+              precision    recall  f1-score   support
+
+       Diger      0.970     0.993     0.981      7156
+    Phishing      0.953     0.812     0.877      1186
+
+    accuracy                          0.968      8342
+   macro avg      0.962     0.903     0.929      8342
+weighted avg      0.967     0.968     0.967      8342
+
+
+Ozellik onem sirasi:
+  is_free_hosting              0.2649
+  domain_age_days_reported     0.1851
+  n_words                      0.1656
+  subdomain_depth              0.1292
+  n_dots                       0.0660
+  charngram_proba              0.0640
+  n_digits                     0.0301
+  domain_age_days              0.0197
+  digit_ratio                  0.0106
+  len_domain                   0.0086
+  cert_age_days                0.0084
+  len_label                    0.0079
+  keyword_hits                 0.0063
+  brand_min_dist               0.0058
+  suspicious_tld               0.0058
+  entropy                      0.0052
+  near_brand_typosquat         0.0045
+  has_keyword                  0.0042
+  n_hyphens                    0.0041
+  starts_with_digit            0.0040
+  is_punycode                  0.0000
+
+--- Karistirici kategorilerde yanlis-pozitif orani (test negatifleri icinde) ---
+  E-ticaret (Genel)            n= 413  yanlis-pozitif orani=%0.00
+  Kariyer / İş Bulma           n= 231  yanlis-pozitif orani=%10.82
+  Kumar / Bahis                n= 363  yanlis-pozitif orani=%1.10
+  Oyun (Gaming)                n= 303  yanlis-pozitif orani=%0.66
+  Yetişkin İçerik              n= 487  yanlis-pozitif orani=%0.41
+  (digerleri)                  n=5359  yanlis-pozitif orani=%0.26
+
+--- Kaynak bazinda recall (test setindeki phishing pozitifler) ---
+  manuel_dogrulama     n=   3  recall=%0.0
+  openphish            n=  53  recall=%86.8
+  phishing_database    n= 882  recall=%82.8
+  phishstats           n= 102  recall=%100.0
+  ut1                  n= 146  recall=%58.2
+
+Yanlis pozitifler (ilk 15):
+  disalaffre.pro
+  emberforgeconsulting.live
+  gwavellc.com
+  muledo.com
+  1001jogos.com.br
+  chheutigenachrichten.com
+  forgefitlife.com
+  ciclismoexplorador.com
+  casinobonusreports.shop
+  cobetsale.com
+  beautifulmall.shop
+  hellhades.com
+  babaseoa.com
+  fapfolder.club
+  argentina.gob.ar
+
+Yanlis negatifler (ilk 15):
+  andrewalpaugh.com
+  gtgamestudios.com
+  polskakiedysteraz.info
+  dttour.cz
+  battenbusiness.com
+  hicdfjvgnue.info
+  workshopcomingskin.com
+  lider.md
+  aagaaz.in
+  gubranics.com
+  dc-collection.com
+  qitharah.sa
+  martinlarosa.com
+  gyorgyiiskola.hu
+  izvestiyahall.ru
