@@ -1,0 +1,97 @@
+domain,category,model_tahmini,model_guven,etiket_guven,label_source
+buy.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.987,0.001,ut1
+buysnus.com,E-ticaret / Elektronik,Tütün,0.987,0.001,ut1
+coronacigar.com,E-ticaret / Elektronik,Tütün,0.986,0.001,ut1
+airsofthouse.cz,E-ticaret / Elektronik,Silah,0.985,0.001,ut1
+gympart.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.984,0.001,ut1
+soletreadmills.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.984,0.001,ut1
+majestic.co.uk,E-ticaret / Elektronik,Alkol,0.983,0.0,ut1
+wanteeed.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.983,0.003,ut1
+armysurplusworld.com,E-ticaret / Elektronik,Askeri / Savunma,0.982,0.001,ut1
+bbr.com,E-ticaret / Elektronik,Alkol,0.982,0.0,ut1
+adorebeauty.com.au,E-ticaret / Elektronik,Güzellik / Kozmetik,0.982,0.003,ut1
+bobbibrowncosmetics.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.982,0.003,ut1
+mothercare.com,E-ticaret / Elektronik,Ebeveynlik / Aile,0.982,0.001,ut1
+begadi.com,E-ticaret / Elektronik,Silah,0.981,0.006,ut1
+beautybase.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.978,0.006,ut1
+coldsteel.com,E-ticaret / Elektronik,Silah,0.977,0.01,ut1
+norauto.fr,E-ticaret / Elektronik,Otomotiv / İkinci El,0.976,0.002,ut1
+eden.co.uk,E-ticaret / Elektronik,Din / Maneviyat,0.975,0.0,ut1
+gsmserver.com,E-ticaret / Elektronik,Geliştirici Araçları / API,0.973,0.0,ut1
+elektronikpara.com.tr,E-ticaret / Elektronik,Ekonomi Haberleri,0.971,0.0,heuristic_tr
+fitshop.de,E-ticaret / Elektronik,Fitness / Spor Salonu,0.97,0.005,ut1
+motorbooks.co.uk,E-ticaret / Elektronik,Kumar / Bahis,0.965,0.0,ut1
+northerner.com,E-ticaret / Elektronik,Tütün,0.964,0.014,ut1
+nobleknight.com,E-ticaret / Elektronik,Oyun (Gaming),0.958,0.008,ut1
+sailnet.com,E-ticaret / Elektronik,Sosyal Ağ / Topluluk,0.957,0.001,ut1
+dealigg.com,Sosyal Ağ / Topluluk,Kupon / İndirim Siteleri,0.986,0.0,ut1
+lawyrs.net,Sosyal Ağ / Topluluk,Hukuk / Avukatlık,0.984,0.0,ut1
+momjunction.com,Sosyal Ağ / Topluluk,Ebeveynlik / Aile,0.982,0.0,ut1
+cozycot.com,Sosyal Ağ / Topluluk,Güzellik / Kozmetik,0.98,0.0,ut1
+blogoscoped.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.979,0.002,ut1
+filmcrave.com,Sosyal Ağ / Topluluk,Sinema / TV,0.973,0.0,ut1
+msn2go.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.965,0.009,ut1
+wobblog.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.965,0.007,ut1
+multiply.com,Sosyal Ağ / Topluluk,Reklam / Analitik Ağları,0.961,0.002,ut1
+fransizcasozluk.gen.tr,Sosyal Ağ / Topluluk,Kütüphane / Referans,0.954,0.002,heuristic_tr
+paltalk.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.951,0.019,ut1
+faces.com,Sosyal Ağ / Topluluk,Güzellik / Kozmetik,0.95,0.0,ut1
+blogmarks.net,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.944,0.015,ut1
+shelfari.com,Sosyal Ağ / Topluluk,Kitap / E-kitap,0.927,0.007,ut1
+mylife.com,Sosyal Ağ / Topluluk,Magazin / Dedikodu,0.925,0.011,ut1
+wamba.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.921,0.01,ut1
+masahub.forum,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.907,0.004,heuristic_tranco
+meebo.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.905,0.013,ut1
+friendsofthechoo-tjoe.co.za,Sosyal Ağ / Topluluk,Video Streaming,0.883,0.004,heuristic_tranco
+habbo.ru,Sosyal Ağ / Topluluk,Oyun (Gaming),0.882,0.053,ut1
+prosper.com,Sosyal Ağ / Topluluk,Yatırım / Borsa,0.88,0.003,ut1
+citeulike.org,Sosyal Ağ / Topluluk,Kütüphane / Referans,0.878,0.029,ut1
+wegame.com,Sosyal Ağ / Topluluk,Oyun (Gaming),0.869,0.062,ut1
+geneva.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.845,0.109,llm_search
+newsvine.com,Sosyal Ağ / Topluluk,Genel / Yerel Haber,0.838,0.002,ut1
+ww.com,Video Streaming,Beslenme / Diyet,0.957,0.001,ut1
+filefactory.com,Video Streaming,Yazılım / Bulut Hizmetleri,0.932,0.004,ut1
+podcast.de,Video Streaming,Podcast,0.921,0.045,ut1
+dzcdn.net,Video Streaming,Müzik,0.892,0.076,ut1
+gaiam.com,Video Streaming,E-ticaret / Elektronik,0.864,0.005,ut1
+ifilm.com,Video Streaming,Sinema / TV,0.772,0.16,ut1
+wwoz.org,Video Streaming,Müzik,0.756,0.212,ut1
+kissfm.ro,Video Streaming,Müzik,0.634,0.291,ut1
+lattemiele.com,Video Streaming,Müzik,0.61,0.338,ut1
+hulkshare.com,Video Streaming,Müzik,0.602,0.342,ut1
+srr.ro,Video Streaming,Müzik,0.552,0.387,ut1
+wow.de,Video Streaming,Korsan İçerik / Warez,0.539,0.068,llm_search
+kjzz.org,Video Streaming,Müzik,0.538,0.382,ut1
+starwars.com,Video Streaming,Sinema / TV,0.535,0.271,ut1
+slotstreamhub.co.uk,Video Streaming,Korsan İçerik / Warez,0.506,0.336,heuristic_tranco
+sharethis.com,Video Streaming,Yazılım / Bulut Hizmetleri,0.493,0.042,ut1
+tudoradio.com,Video Streaming,Müzik,0.492,0.474,ut1
+vidazoo.com,Video Streaming,Reklam / Analitik Ağları,0.477,0.39,ut1
+somafm.com,Video Streaming,Müzik,0.468,0.401,ut1
+broadjam.com,Video Streaming,Müzik,0.453,0.437,ut1
+radioparadise.com,Video Streaming,Müzik,0.442,0.436,ut1
+canliyayin.com.tr,Video Streaming,Kariyer / İş Bulma,0.378,0.003,heuristic_tr
+mpex.net,Video Streaming,Yazılım / Bulut Hizmetleri,0.288,0.145,ut1
+brasilparalelo.com.br,Video Streaming,Kariyer / İş Bulma,0.2,0.034,ut1
+sonyliv.com,Video Streaming,Fitness / Spor Salonu,0.123,0.094,llm_search
+dev.to,Blog / Kişisel Yayıncılık,Sosyal Ağ / Topluluk,0.922,0.005,llm_search
+blogi.com.tr,Blog / Kişisel Yayıncılık,Yazılım / Bulut Hizmetleri,0.732,0.02,heuristic_tr
+burre.ru,Blog / Kişisel Yayıncılık,Phishing,0.604,0.211,ut1
+englib.info,Blog / Kişisel Yayıncılık,Yazılım / Bulut Hizmetleri,0.528,0.012,ut1
+diveintomark.org,Blog / Kişisel Yayıncılık,Kariyer / İş Bulma,0.433,0.199,ut1
+forkandpen.com,Blog / Kişisel Yayıncılık,Kariyer / İş Bulma,0.417,0.161,ut1
+blogspot.nl,Blog / Kişisel Yayıncılık,Phishing,0.356,0.056,ut1
+professorsalt.com,Blog / Kişisel Yayıncılık,Magazin / Dedikodu,0.345,0.087,ut1
+jaggle.nl,Blog / Kişisel Yayıncılık,Yazılım / Bulut Hizmetleri,0.324,0.109,ut1
+lablogs.com,Blog / Kişisel Yayıncılık,Geliştirici Araçları / API,0.311,0.086,ut1
+sof-paradise.info,Blog / Kişisel Yayıncılık,Sosyal Ağ / Topluluk,0.297,0.279,ut1
+youngmoney.com,Blog / Kişisel Yayıncılık,Müzik,0.276,0.012,ut1
+blogstreet.com,Blog / Kişisel Yayıncılık,Mesajlaşma,0.212,0.021,ut1
+sergay.com.mx,Blog / Kişisel Yayıncılık,Phishing,0.179,0.115,ut1
+yuzyilyapidenetim.com.tr,Muhasebe / Vergi,Hosting / Domain,0.23,0.109,heuristic_tr
+teknikyapidenetim.com.tr,Muhasebe / Vergi,Kurumsal / Şirket Siteleri,0.206,0.103,heuristic_tr
+attmalimusavirlik.com.tr,Muhasebe / Vergi,Kurumsal / Şirket Siteleri,0.206,0.103,heuristic_tr
+metropolyapidenetim.com.tr,Muhasebe / Vergi,Sağlık / Tıp,0.17,0.147,heuristic_tr
+zekiyapidenetim.com.tr,Muhasebe / Vergi,Din / Maneviyat,0.124,0.054,heuristic_tr
+5mdenetim.com.tr,Muhasebe / Vergi,Otomotiv / İkinci El,0.092,0.082,heuristic_tr
+pusulamuhasebe.web.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.076,0.065,heuristic_tr

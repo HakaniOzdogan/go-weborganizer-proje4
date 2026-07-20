@@ -1,0 +1,105 @@
+domain,eski_kategori,yeni_kategori,model_guven,eski_etiket_guven
+teknosa.com,E-ticaret / Elektronik,Teknoloji Haberleri,0.902,0.0419
+chatango.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.96,0.0137
+lyad.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.974,0.0036
+paltalk.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.951,0.0189
+bebee.com,Sosyal Ağ / Topluluk,Kariyer / İş Bulma,0.964,0.0011
+faithlife.com,Sosyal Ağ / Topluluk,Din / Maneviyat,0.977,0.0004
+livejournal.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.922,0.0224
+momjunction.com,Sosyal Ağ / Topluluk,Ebeveynlik / Aile,0.982,0.0003
+multiply.com,Sosyal Ağ / Topluluk,Reklam / Analitik Ağları,0.961,0.0016
+mylife.com,Sosyal Ağ / Topluluk,Magazin / Dedikodu,0.925,0.0108
+stylecaster.com,Sosyal Ağ / Topluluk,Magazin / Dedikodu,0.966,0.0009
+threadless.com,Sosyal Ağ / Topluluk,E-ticaret / Elektronik,0.944,0.002
+xing.com,Sosyal Ağ / Topluluk,Kariyer / İş Bulma,0.966,0.0016
+meebo.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.905,0.0126
+meetup.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.948,0.0142
+wamba.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.921,0.0096
+adorebeauty.com.au,E-ticaret / Elektronik,Güzellik / Kozmetik,0.982,0.0028
+airsofthouse.cz,E-ticaret / Elektronik,Silah,0.985,0.0015
+armiusate.it,E-ticaret / Elektronik,Silah,0.939,0.0081
+armysurplusworld.com,E-ticaret / Elektronik,Askeri / Savunma,0.982,0.0011
+aubade.com,E-ticaret / Elektronik,Yetişkin İçerik,0.979,0.0002
+autotrader.ca,E-ticaret / Elektronik,Otomotiv / İkinci El,0.979,0.0027
+azarius.nl,E-ticaret / Elektronik,Uyuşturucu,0.981,0.0015
+bbr.com,E-ticaret / Elektronik,Alkol,0.982,0.0002
+beautybase.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.978,0.0059
+begadi.com,E-ticaret / Elektronik,Silah,0.981,0.0059
+bobbibrowncosmetics.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.982,0.0027
+buysnus.com,E-ticaret / Elektronik,Tütün,0.987,0.001
+buy.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.987,0.0009
+casterman.com,E-ticaret / Elektronik,Kitap / E-kitap,0.941,0.0099
+coldsteel.com,E-ticaret / Elektronik,Silah,0.977,0.0095
+copper.com,E-ticaret / Elektronik,Yazılım / Bulut Hizmetleri,0.945,0.0004
+coronacigar.com,E-ticaret / Elektronik,Tütün,0.986,0.0011
+dotcosmeticos.com.br,E-ticaret / Elektronik,Güzellik / Kozmetik,0.957,0.0172
+e-outdoor.co.uk,E-ticaret / Elektronik,Kumar / Bahis,0.974,0.0003
+ebuyclub.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.985,0.0014
+eden.co.uk,E-ticaret / Elektronik,Din / Maneviyat,0.975,0.0004
+eerdmans.com,E-ticaret / Elektronik,Kitap / E-kitap,0.938,0.0131
+finalemusic.com,E-ticaret / Elektronik,Müzik,0.944,0.0006
+finishline.com,E-ticaret / Elektronik,Spor Haberleri,0.939,0.0035
+fitshop.de,E-ticaret / Elektronik,Fitness / Spor Salonu,0.97,0.0051
+fitnessfactory.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.984,0.0011
+foto.ru,E-ticaret / Elektronik,Sosyal Ağ / Topluluk,0.964,0.001
+fragrancedirect.co.uk,E-ticaret / Elektronik,Güzellik / Kozmetik,0.982,0.0019
+grafs.com,E-ticaret / Elektronik,Silah,0.983,0.0045
+gsmserver.com,E-ticaret / Elektronik,Geliştirici Araçları / API,0.973,0.0002
+gympart.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.984,0.0015
+holts.com,E-ticaret / Elektronik,Tütün,0.985,0.0015
+majestic.co.uk,E-ticaret / Elektronik,Alkol,0.983,0.0002
+maxmovie.com,E-ticaret / Elektronik,Sinema / TV,0.909,0.0017
+militaria.pl,E-ticaret / Elektronik,Askeri / Savunma,0.946,0.0036
+mothercare.com,E-ticaret / Elektronik,Ebeveynlik / Aile,0.982,0.0006
+mostlymusic.com,E-ticaret / Elektronik,Din / Maneviyat,0.915,0.0022
+motorbooks.co.uk,E-ticaret / Elektronik,Kumar / Bahis,0.965,0.0004
+musicroom.com,E-ticaret / Elektronik,Müzik,0.935,0.0016
+norauto.fr,E-ticaret / Elektronik,Otomotiv / İkinci El,0.976,0.0023
+nobleknight.com,E-ticaret / Elektronik,Oyun (Gaming),0.958,0.0076
+northerner.com,E-ticaret / Elektronik,Tütün,0.964,0.0144
+nuerburgring.de,E-ticaret / Elektronik,Spor Haberleri,0.911,0.0018
+parfym.se,E-ticaret / Elektronik,Güzellik / Kozmetik,0.978,0.0054
+promovacances.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.951,0.0026
+promobit.com.br,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.986,0.001
+r2sports.com,E-ticaret / Elektronik,Oyun (Gaming),0.93,0.0013
+rituals.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.982,0.0026
+sailnet.com,E-ticaret / Elektronik,Sosyal Ağ / Topluluk,0.957,0.001
+soletreadmills.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.984,0.0013
+stand-prive.com,E-ticaret / Elektronik,Magazin / Dedikodu,0.967,0.0015
+wanteeed.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.983,0.0031
+msn2go.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.965,0.009
+blogmarks.net,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.944,0.0153
+blogoscoped.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.979,0.0022
+cozycot.com,Sosyal Ağ / Topluluk,Güzellik / Kozmetik,0.98,0.0002
+designbump.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.941,0.0136
+dealigg.com,Sosyal Ağ / Topluluk,Kupon / İndirim Siteleri,0.986,0.0004
+curriki.org,Sosyal Ağ / Topluluk,Online Eğitim,0.983,0.0001
+earnersclub.net,Sosyal Ağ / Topluluk,Kumar / Bahis,0.93,0.0005
+faces.com,Sosyal Ağ / Topluluk,Güzellik / Kozmetik,0.95,0.0002
+filmcrave.com,Sosyal Ağ / Topluluk,Sinema / TV,0.973,0.0003
+lawyrs.net,Sosyal Ağ / Topluluk,Hukuk / Avukatlık,0.984,0.0002
+shelfari.com,Sosyal Ağ / Topluluk,Kitap / E-kitap,0.927,0.0068
+wobblog.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.965,0.0075
+filefactory.com,Video Streaming,Yazılım / Bulut Hizmetleri,0.932,0.0036
+fatihcicek.com.tr,E-ticaret / Elektronik,Din / Maneviyat,0.96,0.0003
+hesapsatis.com.tr,E-ticaret / Elektronik,Oyun (Gaming),0.953,0.0015
+caganelektronik.com.tr,E-ticaret / Elektronik,Teknoloji Haberleri,0.928,0.0324
+cetinelektronik.com.tr,E-ticaret / Elektronik,Sağlık / Tıp,0.958,0.0022
+elektronikpara.com.tr,E-ticaret / Elektronik,Ekonomi Haberleri,0.971,0.0001
+fransizcasozluk.gen.tr,Sosyal Ağ / Topluluk,Kütüphane / Referans,0.954,0.0024
+masahub.forum,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.907,0.0035
+xnxxxxxxxxarab.forum,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.929,0.002
+bigo.sg,Video Streaming,Teknoloji Haberleri,0.974,0.0002
+comingsoon.it,Video Streaming,Sinema / TV,0.922,0.035
+creacast.com,Video Streaming,Müzik,0.936,0.0431
+eminem.com,Video Streaming,Magazin / Dedikodu,0.94,0.0123
+heavy.com,Video Streaming,Spor Haberleri,0.967,0.0005
+hoichoi.tv,Video Streaming,Sinema / TV,0.95,0.0153
+karafun.com,Video Streaming,Müzik,0.92,0.0415
+mibbit.com,Video Streaming,Mesajlaşma,0.964,0.0008
+mymovies.it,Video Streaming,Sinema / TV,0.956,0.0151
+podcast.de,Video Streaming,Podcast,0.921,0.045
+radiopopolare.it,Video Streaming,Müzik,0.964,0.0188
+ooyala.com,Video Streaming,Reklam / Analitik Ağları,0.965,0.0044
+ww.com,Video Streaming,Beslenme / Diyet,0.957,0.0008
+edsupportforum.com,Sosyal Ağ / Topluluk,Beslenme / Diyet,0.947,0.0028
