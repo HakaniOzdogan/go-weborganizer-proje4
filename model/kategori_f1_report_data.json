@@ -1,0 +1,401 @@
+[
+ {
+  "category": "Phishing",
+  "precision": 0.21,
+  "recall": 0.45,
+  "f1": 0.29,
+  "n": 40
+ },
+ {
+  "category": "Muhasebe / Vergi",
+  "precision": 1.0,
+  "recall": 0.21,
+  "f1": 0.35,
+  "n": 28
+ },
+ {
+  "category": "Sosyal Ağ / Topluluk",
+  "precision": 0.63,
+  "recall": 0.55,
+  "f1": 0.59,
+  "n": 40
+ },
+ {
+  "category": "Kariyer / İş Bulma",
+  "precision": 0.54,
+  "recall": 0.8,
+  "f1": 0.65,
+  "n": 40
+ },
+ {
+  "category": "Korsan İçerik / Warez",
+  "precision": 1.0,
+  "recall": 0.53,
+  "f1": 0.69,
+  "n": 40
+ },
+ {
+  "category": "E-ticaret / Elektronik",
+  "precision": 0.62,
+  "recall": 0.82,
+  "f1": 0.71,
+  "n": 40
+ },
+ {
+  "category": "Blog / Kişisel Yayıncılık",
+  "precision": 0.67,
+  "recall": 0.78,
+  "f1": 0.72,
+  "n": 40
+ },
+ {
+  "category": "Sivil Toplum / STK",
+  "precision": 0.88,
+  "recall": 0.61,
+  "f1": 0.72,
+  "n": 38
+ },
+ {
+  "category": "Video Streaming",
+  "precision": 0.79,
+  "recall": 0.68,
+  "f1": 0.73,
+  "n": 40
+ },
+ {
+  "category": "Nefret Söylemi",
+  "precision": 0.92,
+  "recall": 0.6,
+  "f1": 0.73,
+  "n": 40
+ },
+ {
+  "category": "Yazılım / Bulut Hizmetleri",
+  "precision": 0.71,
+  "recall": 0.75,
+  "f1": 0.73,
+  "n": 40
+ },
+ {
+  "category": "Giyim / Moda",
+  "precision": 0.96,
+  "recall": 0.6,
+  "f1": 0.74,
+  "n": 40
+ },
+ {
+  "category": "Proxy / VPN / Anonimleştirici",
+  "precision": 0.62,
+  "recall": 0.93,
+  "f1": 0.74,
+  "n": 40
+ },
+ {
+  "category": "Sağlık / Tıp",
+  "precision": 1.0,
+  "recall": 0.6,
+  "f1": 0.75,
+  "n": 40
+ },
+ {
+  "category": "Bankacılık / Sigorta",
+  "precision": 0.68,
+  "recall": 0.95,
+  "f1": 0.79,
+  "n": 40
+ },
+ {
+  "category": "Hosting / Domain",
+  "precision": 0.9,
+  "recall": 0.7,
+  "f1": 0.79,
+  "n": 40
+ },
+ {
+  "category": "Magazin / Dedikodu",
+  "precision": 0.76,
+  "recall": 0.85,
+  "f1": 0.8,
+  "n": 40
+ },
+ {
+  "category": "Kurumsal / Şirket Siteleri",
+  "precision": 0.86,
+  "recall": 0.75,
+  "f1": 0.8,
+  "n": 40
+ },
+ {
+  "category": "Yatırım / Borsa",
+  "precision": 0.76,
+  "recall": 0.88,
+  "f1": 0.81,
+  "n": 40
+ },
+ {
+  "category": "Kitap / E-kitap",
+  "precision": 0.91,
+  "recall": 0.72,
+  "f1": 0.81,
+  "n": 40
+ },
+ {
+  "category": "Spor Haberleri",
+  "precision": 0.77,
+  "recall": 0.93,
+  "f1": 0.84,
+  "n": 40
+ },
+ {
+  "category": "Mesajlaşma",
+  "precision": 0.83,
+  "recall": 0.85,
+  "f1": 0.84,
+  "n": 40
+ },
+ {
+  "category": "Fitness / Spor Salonu",
+  "precision": 0.89,
+  "recall": 0.8,
+  "f1": 0.84,
+  "n": 40
+ },
+ {
+  "category": "Uyuşturucu",
+  "precision": 0.91,
+  "recall": 0.78,
+  "f1": 0.84,
+  "n": 40
+ },
+ {
+  "category": "Ekonomi Haberleri",
+  "precision": 0.83,
+  "recall": 0.88,
+  "f1": 0.85,
+  "n": 40
+ },
+ {
+  "category": "Otomotiv / İkinci El",
+  "precision": 0.94,
+  "recall": 0.78,
+  "f1": 0.85,
+  "n": 40
+ },
+ {
+  "category": "Oyun (Gaming)",
+  "precision": 0.83,
+  "recall": 0.88,
+  "f1": 0.85,
+  "n": 40
+ },
+ {
+  "category": "Genel / Yerel Haber",
+  "precision": 0.8,
+  "recall": 0.93,
+  "f1": 0.86,
+  "n": 40
+ },
+ {
+  "category": "Webmail / E-posta",
+  "precision": 0.92,
+  "recall": 0.82,
+  "f1": 0.87,
+  "n": 40
+ },
+ {
+  "category": "Teknoloji Haberleri",
+  "precision": 0.86,
+  "recall": 0.9,
+  "f1": 0.88,
+  "n": 40
+ },
+ {
+  "category": "Online Eğitim",
+  "precision": 0.84,
+  "recall": 0.93,
+  "f1": 0.88,
+  "n": 40
+ },
+ {
+  "category": "Beslenme / Diyet",
+  "precision": 0.88,
+  "recall": 0.88,
+  "f1": 0.88,
+  "n": 40
+ },
+ {
+  "category": "Emlak",
+  "precision": 1.0,
+  "recall": 0.8,
+  "f1": 0.89,
+  "n": 35
+ },
+ {
+  "category": "Müzik",
+  "precision": 0.88,
+  "recall": 0.9,
+  "f1": 0.89,
+  "n": 40
+ },
+ {
+  "category": "Kütüphane / Referans",
+  "precision": 0.88,
+  "recall": 0.9,
+  "f1": 0.89,
+  "n": 40
+ },
+ {
+  "category": "Seyahat / Turizm",
+  "precision": 1.0,
+  "recall": 0.8,
+  "f1": 0.89,
+  "n": 40
+ },
+ {
+  "category": "Kumar / Bahis",
+  "precision": 0.86,
+  "recall": 0.93,
+  "f1": 0.89,
+  "n": 40
+ },
+ {
+  "category": "Alkol",
+  "precision": 0.9,
+  "recall": 0.88,
+  "f1": 0.89,
+  "n": 40
+ },
+ {
+  "category": "Reklam / Analitik Ağları",
+  "precision": 0.9,
+  "recall": 0.88,
+  "f1": 0.89,
+  "n": 40
+ },
+ {
+  "category": "Podcast",
+  "precision": 0.88,
+  "recall": 0.93,
+  "f1": 0.9,
+  "n": 40
+ },
+ {
+  "category": "Arama Motorları",
+  "precision": 0.92,
+  "recall": 0.88,
+  "f1": 0.9,
+  "n": 40
+ },
+ {
+  "category": "Yetişkin İçerik",
+  "precision": 0.85,
+  "recall": 0.97,
+  "f1": 0.91,
+  "n": 40
+ },
+ {
+  "category": "Kupon / İndirim Siteleri",
+  "precision": 0.88,
+  "recall": 0.95,
+  "f1": 0.92,
+  "n": 40
+ },
+ {
+  "category": "Din / Maneviyat",
+  "precision": 0.87,
+  "recall": 0.97,
+  "f1": 0.92,
+  "n": 40
+ },
+ {
+  "category": "Askeri / Savunma",
+  "precision": 0.95,
+  "recall": 0.9,
+  "f1": 0.92,
+  "n": 40
+ },
+ {
+  "category": "Arkadaşlık / Flört",
+  "precision": 0.93,
+  "recall": 0.93,
+  "f1": 0.93,
+  "n": 40
+ },
+ {
+  "category": "Devlet Kurumları",
+  "precision": 0.89,
+  "recall": 0.97,
+  "f1": 0.93,
+  "n": 40
+ },
+ {
+  "category": "Kripto Para",
+  "precision": 0.97,
+  "recall": 0.9,
+  "f1": 0.94,
+  "n": 40
+ },
+ {
+  "category": "Güzellik / Kozmetik",
+  "precision": 0.97,
+  "recall": 0.9,
+  "f1": 0.94,
+  "n": 40
+ },
+ {
+  "category": "Ebeveynlik / Aile",
+  "precision": 0.97,
+  "recall": 0.9,
+  "f1": 0.94,
+  "n": 40
+ },
+ {
+  "category": "Geliştirici Araçları / API",
+  "precision": 0.93,
+  "recall": 0.95,
+  "f1": 0.94,
+  "n": 40
+ },
+ {
+  "category": "Sinema / TV",
+  "precision": 0.93,
+  "recall": 0.97,
+  "f1": 0.95,
+  "n": 40
+ },
+ {
+  "category": "Üniversite / Akademik",
+  "precision": 0.95,
+  "recall": 0.95,
+  "f1": 0.95,
+  "n": 40
+ },
+ {
+  "category": "Dil Öğrenme",
+  "precision": 0.97,
+  "recall": 0.93,
+  "f1": 0.95,
+  "n": 40
+ },
+ {
+  "category": "Tütün",
+  "precision": 0.97,
+  "recall": 0.95,
+  "f1": 0.96,
+  "n": 40
+ },
+ {
+  "category": "Silah",
+  "precision": 0.97,
+  "recall": 0.95,
+  "f1": 0.96,
+  "n": 40
+ },
+ {
+  "category": "Hukuk / Avukatlık",
+  "precision": 0.98,
+  "recall": 1.0,
+  "f1": 0.99,
+  "n": 40
+ }
+]

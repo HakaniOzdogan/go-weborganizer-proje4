@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Domain Kategorilendirme Paneli</title>
+<style>
+  :root {
+    --bg-1:#eef1f8; --bg-2:#f7f3fb; --fg:#1c1d24; --muted:#767a87; --card:#ffffffcc;
+    --card-solid:#ffffff; --border:#e7e6ef; --accent-1:#6d5bd0; --accent-2:#8f7ff0;
+    --accent-fg:#ffffff; --ok:#1f9d55; --ok-soft:#e7f7ee; --bar-track:#eef0f7;
+    --shadow:0 8px 24px -8px rgba(80,70,140,.18), 0 2px 6px -2px rgba(80,70,140,.10);
+    --shadow-sm:0 2px 8px -2px rgba(80,70,140,.14);
+    --danger:#e5484d; --danger-soft:#fdeceb; --warn:#c47f00; --warn-soft:#fdf3e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg-1:#14141b; --bg-2:#1a1725; --fg:#eceef5; --muted:#9a9db0; --card:#1e1e29cc;
+      --card-solid:#20202b; --border:#2d2d3c; --accent-1:#8f7ff0; --accent-2:#a89bf5;
+      --accent-fg:#12111a; --ok:#4fd484; --ok-soft:#173324; --bar-track:#2a2a38;
+      --shadow:0 10px 28px -10px rgba(0,0,0,.55), 0 2px 6px -2px rgba(0,0,0,.4);
+      --shadow-sm:0 2px 10px -2px rgba(0,0,0,.45);
+      --danger:#f0787c; --danger-soft:#3a2023; --warn:#f0b93d; --warn-soft:#332a12; }
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; color:var(--fg);
+    font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:
+      radial-gradient(1100px 500px at 12% -8%, var(--bg-2), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, var(--bg-2), transparent 55%),
+      var(--bg-1);
+    background-attachment:fixed;
+  }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 20px 70px; }
+
+  .brand { display:flex; align-items:center; gap:12px; margin-bottom:6px; }
+  .brand-mark {
+    width:38px; height:38px; border-radius:12px; flex-shrink:0;
+    background:linear-gradient(140deg,var(--accent-1),var(--accent-2));
+    box-shadow:var(--shadow-sm);
+    display:flex; align-items:center; justify-content:center;
+    font-size:18px;
+  }
+  h1 { font-size:1.4em; margin:0; letter-spacing:-.01em; }
+  .sub { color:var(--muted); margin:6px 0 30px 50px; font-size:.93em; }
+
+  .card {
+    background:var(--card); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    border:1px solid var(--border); border-radius:20px; padding:22px;
+    margin-bottom:22px; box-shadow:var(--shadow);
+    transition:box-shadow .25s ease;
+  }
+
+  .tabs {
+    display:flex; gap:4px; margin-bottom:18px; padding:4px;
+    background:var(--bar-track); border-radius:14px;
+  }
+  .tab-btn {
+    flex:1; padding:9px 14px; border-radius:11px; border:none; background:transparent;
+    color:var(--muted); cursor:pointer; font-size:.9em; font-weight:600;
+    transition:background .2s ease, color .2s ease, box-shadow .2s ease;
+  }
+  .tab-btn.active { background:var(--card-solid); color:var(--fg); box-shadow:var(--shadow-sm); }
+
+  textarea, input[type=text] {
+    width:100%; padding:13px 15px; border-radius:14px; border:1.5px solid var(--border);
+    background:var(--card-solid); color:var(--fg); font-size:14.5px; font-family:inherit;
+    resize:vertical; transition:border-color .18s ease, box-shadow .18s ease; outline:none;
+  }
+  textarea:focus, input[type=text]:focus {
+    border-color:var(--accent-1); box-shadow:0 0 0 4px color-mix(in srgb, var(--accent-1) 16%, transparent);
+  }
+  textarea { min-height:130px; }
+
+  .row { display:flex; gap:10px; margin-top:14px; align-items:center; }
+  button.go {
+    padding:11px 22px; border-radius:13px; border:none;
+    background:linear-gradient(135deg,var(--accent-1),var(--accent-2)); color:var(--accent-fg);
+    font-weight:700; cursor:pointer; font-size:.95em; letter-spacing:.01em;
+    box-shadow:0 6px 16px -4px color-mix(in srgb, var(--accent-1) 55%, transparent);
+    transition:transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+  }
+  button.go:hover:not(:disabled) { transform:translateY(-1px); box-shadow:0 8px 20px -4px color-mix(in srgb, var(--accent-1) 65%, transparent); }
+  button.go:active:not(:disabled) { transform:translateY(0); }
+  button.go:disabled { opacity:.55; cursor:default; transform:none; }
+
+  .hint { color:var(--muted); font-size:.83em; margin-top:10px; line-height:1.5; }
+  .error {
+    color:var(--danger); background:var(--danger-soft); border:1px solid color-mix(in srgb, var(--danger) 30%, transparent);
+    padding:10px 14px; border-radius:12px; font-size:.88em; margin-top:12px;
+  }
+
+  .top-result { display:flex; align-items:baseline; gap:12px; margin-bottom:8px; flex-wrap:wrap; }
+  .top-cat { font-size:1.7em; font-weight:800; letter-spacing:-.01em; }
+  .top-conf {
+    color:var(--ok); background:var(--ok-soft); font-weight:700; font-size:.78em;
+    padding:4px 10px; border-radius:100px;
+  }
+  .page-meta {
+    color:var(--muted); font-size:.83em; margin-bottom:20px; word-break:break-all;
+    padding-bottom:16px; border-bottom:1px solid var(--border);
+  }
+
+  .bar-row { display:grid; grid-template-columns:200px 1fr 52px; gap:12px; align-items:center; margin:9px 0; font-size:.87em; }
+  .bar-row .cat-name { color:var(--fg); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .bar-track { background:var(--bar-track); border-radius:100px; height:9px; overflow:hidden; }
+  .bar-fill {
+    height:100%; border-radius:100px; background:linear-gradient(90deg,var(--accent-1),var(--accent-2));
+    transition:width .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .bar-fill.top { background:linear-gradient(90deg,var(--ok),color-mix(in srgb, var(--ok) 70%, white 10%)); }
+  .conf-num { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; font-size:.94em; }
+  .hidden { display:none !important; }
+
+  .spinner {
+    display:inline-block; width:14px; height:14px; border:2px solid var(--accent-fg);
+    border-top-color:transparent; border-radius:50%; animation:spin .7s linear infinite;
+    margin-right:7px; vertical-align:-2px;
+  }
+  @keyframes spin { to { transform:rotate(360deg); } }
+
+  .badge {
+    display:flex; align-items:flex-start; gap:10px; padding:12px 14px; border-radius:14px;
+    font-size:.87em; margin-bottom:14px; line-height:1.5;
+  }
+  .badge .ico { font-size:1.05em; flex-shrink:0; margin-top:-1px; }
+  .phish-badge.warn { background:var(--danger-soft); border:1px solid color-mix(in srgb, var(--danger) 30%, transparent); color:var(--danger); }
+  .phish-badge.ok { background:var(--bar-track); border:1px solid var(--border); color:var(--muted); }
+  .warn-badge { background:var(--warn-soft); border:1px solid color-mix(in srgb, var(--warn) 35%, transparent); color:var(--warn); }
+
+  @media (max-width:480px) {
+    .bar-row { grid-template-columns:1fr; row-gap:5px; }
+    .conf-num { text-align:left; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="brand-mark">🧭</div>
+    <h1>Domain Kategorilendirme Paneli</h1>
+  </div>
+  <p class="sub" id="subTitle">Eğitilen XLM-R modeli — canlı tahmin</p>
+
+  <div class="card">
+    <div class="tabs">
+      <button class="tab-btn active" id="tabUrl" onclick="switchTab('url')">URL'den çek</button>
+      <button class="tab-btn" id="tabText" onclick="switchTab('text')">Metin yapıştır</button>
+    </div>
+
+    <div id="panelUrl">
+      <input type="text" id="urlInput" placeholder="örn. trendyol.com veya https://example.com" />
+      <div class="hint">Sayfa canlı çekilir (bot korumalı siteler başarısız olabilir — o durumda "Metin yapıştır" sekmesini kullan).</div>
+    </div>
+
+    <div id="panelText" class="hidden">
+      <textarea id="textInput" placeholder="Başlık + açıklama + sayfa metnini buraya yapıştır..."></textarea>
+    </div>
+
+    <div class="row">
+      <button class="go" id="goBtn" onclick="predict()">Kategorize Et</button>
+    </div>
+    <div class="error hidden" id="errorBox"></div>
+  </div>
+
+  <div class="card hidden" id="resultCard">
+    <div id="warnBadge" class="badge warn-badge hidden"></div>
+    <div id="phishBadge" class="badge phish-badge hidden"></div>
+    <div id="pageMeta" class="page-meta hidden"></div>
+    <div class="top-result">
+      <span class="top-cat" id="topCat"></span>
+      <span class="top-conf" id="topConf"></span>
+    </div>
+    <div id="barList"></div>
+  </div>
+</div>
+
+<script>
+let mode = 'url';
+function switchTab(m) {
+  mode = m;
+  document.getElementById('tabUrl').classList.toggle('active', m === 'url');
+  document.getElementById('tabText').classList.toggle('active', m === 'text');
+  document.getElementById('panelUrl').classList.toggle('hidden', m !== 'url');
+  document.getElementById('panelText').classList.toggle('hidden', m !== 'text');
+}
+
+async function predict() {
+  const btn = document.getElementById('goBtn');
+  const errBox = document.getElementById('errorBox');
+  const resultCard = document.getElementById('resultCard');
+  errBox.classList.add('hidden');
+  resultCard.classList.add('hidden');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>İşleniyor...';
+
+  try {
+    let resp, data;
+    if (mode === 'url') {
+      const url = document.getElementById('urlInput').value.trim();
+      if (!url) throw new Error('URL gir.');
+      resp = await fetch('/api/predict_url', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({url})
+      });
+    } else {
+      const text = document.getElementById('textInput').value.trim();
+      if (!text) throw new Error('Metin gir.');
+      resp = await fetch('/api/predict_text', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({text})
+      });
+    }
+    data = await resp.json();
+    if (!resp.ok) throw new Error(data.error || 'Bilinmeyen hata');
+
+    renderResult(data);
+  } catch (e) {
+    errBox.textContent = e.message;
+    errBox.classList.remove('hidden');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Kategorize Et';
+  }
+}
+
+function renderResult(data) {
+  const resultCard = document.getElementById('resultCard');
+  const pageMeta = document.getElementById('pageMeta');
+  const phishBadge = document.getElementById('phishBadge');
+  const warnBadge = document.getElementById('warnBadge');
+
+  if (data.low_confidence_fetch) {
+    warnBadge.classList.remove('hidden');
+    warnBadge.innerHTML = '<span class="ico">⚠️</span><span>Bu sayfa oturum açma ekranı veya JS-duvarı ile korunuyor olabilir — çekilen metin çok kısa/genel, tahmin güvenilir olmayabilir. Gerçek içeriği "Metin yapıştır" sekmesine elle yapıştırmayı dene.</span>';
+  } else {
+    warnBadge.classList.add('hidden');
+  }
+
+  if (data.phishing_check) {
+    const pc = data.phishing_check;
+    phishBadge.classList.remove('hidden');
+    const ageStr = pc.domain_age_days != null ? `domain yaşı: ${pc.domain_age_days} gün` : 'domain yaşı: bilinmiyor (WHOIS yanıt vermedi)';
+    const hostStr = pc.is_free_hosting ? ' · ücretsiz hosting platformunda' : '';
+    if (pc.flagged) {
+      phishBadge.className = 'badge phish-badge warn';
+      phishBadge.innerHTML = `<span class="ico">⚠️</span><span>Phishing dedektörü tetiklendi (skor ${pc.score} ≥ eşik ${pc.threshold}) — ${ageStr}${hostStr}.</span>`;
+    } else {
+      phishBadge.className = 'badge phish-badge ok';
+      phishBadge.innerHTML = `<span class="ico">✓</span><span>Phishing dedektörü: temiz (skor ${pc.score} < eşik ${pc.threshold}, F1≈0.89) — ${ageStr}${hostStr}.</span>`;
+    }
+  } else {
+    phishBadge.classList.add('hidden');
+  }
+
+  if (data.page) {
+    pageMeta.classList.remove('hidden');
+    pageMeta.textContent = `${data.page.url}  —  "${data.page.title || '(başlık yok)'}"`;
+  } else {
+    pageMeta.classList.add('hidden');
+  }
+
+  const preds = data.predictions || [];
+  if (preds.length === 0) {
+    document.getElementById('topCat').textContent = data.fetch_error ? 'Kategori tahmin edilemedi' : '—';
+    document.getElementById('topConf').textContent = data.fetch_error || '';
+    document.getElementById('barList').innerHTML = '';
+    resultCard.classList.remove('hidden');
+    return;
+  }
+  document.getElementById('topCat').textContent = preds[0].category;
+  document.getElementById('topConf').textContent = `%${(preds[0].confidence*100).toFixed(1)} güven`;
+
+  const barList = document.getElementById('barList');
+  barList.innerHTML = '';
+  preds.forEach((p, i) => {
+    const pct = (p.confidence*100).toFixed(1);
+    const row = document.createElement('div');
+    row.className = 'bar-row';
+    row.innerHTML = `
+      <span class="cat-name">${p.category}</span>
+      <span class="bar-track"><span class="bar-fill${i===0?' top':''}" style="width:0%" data-w="${pct}"></span></span>
+      <span class="conf-num">%${pct}</span>`;
+    barList.appendChild(row);
+  });
+  resultCard.classList.remove('hidden');
+  requestAnimationFrame(() => {
+    barList.querySelectorAll('.bar-fill').forEach(el => { el.style.width = el.dataset.w + '%'; });
+  });
+}
+
+document.getElementById('urlInput').addEventListener('keydown', e => { if (e.key === 'Enter') predict(); });
+document.getElementById('textInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) predict();
+});
+
+fetch('/api/info').then(r => r.json()).then(info => {
+  document.getElementById('subTitle').textContent =
+    `Eğitilen XLM-R modeli — ${info.n_categories} kategori üzerinden canlı tahmin (${info.device})`;
+}).catch(() => {});
+</script>
+</body>
+</html>
