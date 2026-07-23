@@ -1,0 +1,61 @@
+kategori	f1	support
+Sosyal Ağ / Topluluk	0.263	112
+Forum / Soru-Cevap	0.455	42
+Kariyer / İş Bulma	0.709	77
+Video Streaming	0.725	37
+Phishing	0.774	205
+Mesajlaşma	0.780	44
+Yazılım / Bulut Hizmetleri	0.819	89
+Muhasebe / Vergi	0.833	47
+Blog / Kişisel Yayıncılık	0.839	54
+Uyuşturucu	0.850	19
+Müzik	0.852	52
+Hava Durumu	0.861	44
+Proxy / VPN / Anonimleştirici	0.865	85
+Yemek Tarifleri / Mutfak	0.868	28
+Podcast	0.870	36
+Arkadaşlık / Flört	0.870	41
+Webmail / E-posta	0.875	16
+Kitap / E-kitap	0.881	53
+Kurumsal / Şirket Siteleri	0.882	45
+Oyun (Gaming)	0.883	179
+Geliştirici Araçları / API	0.884	96
+Güzellik / Kozmetik	0.885	51
+Nefret Söylemi	0.889	4
+Kripto Para	0.892	37
+Spor Haberleri	0.892	64
+Silah	0.895	40
+Tütün	0.896	36
+E-ticaret / Elektronik	0.902	267
+Teknoloji Haberleri	0.902	46
+Korsan İçerik / Warez	0.902	43
+Reklam / Analitik Ağları	0.905	72
+Ebeveynlik / Aile	0.906	29
+Hosting / Domain	0.909	73
+Kütüphane / Referans	0.911	46
+Otomotiv / İkinci El	0.915	117
+Kumar / Bahis	0.917	184
+Fitness / Spor Salonu	0.918	45
+Giyim / Moda	0.919	37
+Ekonomi Haberleri	0.920	44
+Sağlık / Tıp	0.926	65
+Yatırım / Borsa	0.928	60
+Din / Maneviyat	0.932	63
+Sinema / TV	0.940	48
+Genel / Yerel Haber	0.940	103
+Seyahat / Turizm	0.941	42
+Magazin / Dedikodu	0.950	40
+Dil Öğrenme	0.954	33
+Alkol	0.954	32
+Hukuk / Avukatlık	0.957	48
+Online Eğitim	0.958	47
+Üniversite / Akademik	0.959	48
+Yetişkin İçerik	0.959	304
+Devlet Kurumları	0.960	128
+Bankacılık / Sigorta	0.962	200
+Beslenme / Diyet	0.962	40
+Emlak	0.963	68
+Kupon / İndirim Siteleri	0.971	36
+Askeri / Savunma	0.972	37
+Sivil Toplum / STK	0.972	53
+Arama Motorları	1.000	4
