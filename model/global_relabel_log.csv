@@ -1,0 +1,1090 @@
+domain,eski_kategori,yeni_kategori,model_guven,eski_etiket_guven,label_source
+arama.com,Arama Motorları,Sinema / TV,0.962,0.0001,llm_search
+aol.com,Arama Motorları,Genel / Yerel Haber,0.979,0.0001,llm_search
+duckduckgo.com,Arama Motorları,Webmail / E-posta,0.964,0.0015,llm_search
+lycos.com,Arama Motorları,Webmail / E-posta,0.992,0.0003,llm_search
+afrointroductions.com,Yetişkin İçerik,Arkadaşlık / Flört,0.985,0.0062,ut1
+ashleymadison.com,Yetişkin İçerik,Arkadaşlık / Flört,0.989,0.0035,ut1
+commondreams.org,Arkadaşlık / Flört,Genel / Yerel Haber,0.974,0.0002,ut1
+latinamericancupid.com,Yetişkin İçerik,Arkadaşlık / Flört,0.989,0.0037,ut1
+pcmax.jp,Yetişkin İçerik,Arkadaşlık / Flört,0.936,0.0275,ut1
+tinychat.com,Arkadaşlık / Flört,Mesajlaşma,0.984,0.0043,ut1
+baykartech.com,Askeri / Savunma,Teknoloji Haberleri,0.989,0.0004,llm_search
+boeing.com,Askeri / Savunma,Kurumsal / Şirket Siteleri,0.982,0.0018,llm_search
+roketsan.com.tr,Askeri / Savunma,Silah,0.989,0.0025,llm_search
+delta.com,Bankacılık / Sigorta,Seyahat / Turizm,0.984,0.0008,ut1
+energystar.gov,Bankacılık / Sigorta,Devlet Kurumları,0.989,0.0012,ut1
+ica.se,Bankacılık / Sigorta,E-ticaret / Elektronik,0.903,0.0043,ut1
+jpmorganchase.com,Bankacılık / Sigorta,Askeri / Savunma,0.985,0.0007,ut1
+qnb.com.tr,Bankacılık / Sigorta,Ekonomi Haberleri,0.978,0.0047,llm_search
+purdue.edu,Bankacılık / Sigorta,Üniversite / Akademik,0.993,0.0001,ut1
+walmart.ca,Bankacılık / Sigorta,E-ticaret / Elektronik,0.983,0.001,ut1
+dev.to,Blog / Kişisel Yayıncılık,Sosyal Ağ / Topluluk,0.922,0.0047,llm_search
+hetzner.com,Yazılım / Bulut Hizmetleri,Hosting / Domain,0.961,0.025,llm_search
+yok.gov.tr,Devlet Kurumları,Üniversite / Akademik,0.988,0.0012,llm_search
+linguee.com,Dil Öğrenme,Kütüphane / Referans,0.947,0.0386,llm_search
+wordreference.com,Dil Öğrenme,Kütüphane / Referans,0.966,0.0142,llm_search
+cdiscount.com,Otomotiv / İkinci El,Kupon / İndirim Siteleri,0.994,0.0001,ut1
+diy.com,E-ticaret / Elektronik,Phishing,0.902,0.0124,ut1
+johnlewis.com,Giyim / Moda,E-ticaret / Elektronik,0.97,0.0016,ut1
+borsagundem.com.tr,Ekonomi Haberleri,Yatırım / Borsa,0.984,0.003,llm_search
+ft.com,Ekonomi Haberleri,Yatırım / Borsa,0.989,0.0038,llm_search
+investing.com,Ekonomi Haberleri,Yatırım / Borsa,0.991,0.0008,llm_search
+morningstar.com,Ekonomi Haberleri,Yatırım / Borsa,0.988,0.0028,llm_search
+seekingalpha.com,Ekonomi Haberleri,Yatırım / Borsa,0.989,0.0034,llm_search
+teknosa.com,E-ticaret / Elektronik,Teknoloji Haberleri,0.991,0.0007,llm_search
+redfin.com,Emlak,Webmail / E-posta,0.94,0.0004,llm_search
+garminconnect.com,Fitness / Spor Salonu,Spor Haberleri,0.929,0.0423,llm_search
+sporthink.com.tr,Fitness / Spor Salonu,Spor Haberleri,0.957,0.0289,llm_search
+chatzona.org,Sosyal Ağ / Topluluk,Mesajlaşma,0.905,0.0417,ut1
+chatango.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.993,0.0012,ut1
+kickchat.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.947,0.0291,ut1
+lyad.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.988,0.0016,ut1
+paltalk.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.99,0.0014,ut1
+adage.com,Genel / Yerel Haber,Reklam / Analitik Ağları,0.95,0.0003,ut1
+csmonitor.com,Genel / Yerel Haber,Din / Maneviyat,0.955,0.0036,ut1
+sabah.com.tr,Ekonomi Haberleri,Genel / Yerel Haber,0.988,0.0014,llm_search
+semana.com,Magazin / Dedikodu,Genel / Yerel Haber,0.981,0.0002,ut1
+porkbun.com,Hosting / Domain,Proxy / VPN / Anonimleştirici,0.909,0.0052,llm_search
+mevzuat.gov.tr,Hukuk / Avukatlık,Devlet Kurumları,0.984,0.0003,llm_search
+blofin.com,Kariyer / İş Bulma,Kripto Para,0.952,0.014,ut1
+christianpost.com,Kariyer / İş Bulma,Din / Maneviyat,0.986,0.0003,ut1
+ecos.am,Kariyer / İş Bulma,Kripto Para,0.991,0.0006,ut1
+flirt.com,Kariyer / İş Bulma,Arkadaşlık / Flört,0.99,0.0001,ut1
+football-eg.com,Kariyer / İş Bulma,Spor Haberleri,0.995,0.0,ut1
+gamblock.com,Kariyer / İş Bulma,Kumar / Bahis,0.955,0.0016,ut1
+haddan.ru,Kariyer / İş Bulma,Oyun (Gaming),0.969,0.0021,ut1
+heaven.porn,Kariyer / İş Bulma,Yetişkin İçerik,0.995,0.0001,ut1
+baravik.org,Korsan İçerik / Warez,Sosyal Ağ / Topluluk,0.985,0.0003,ut1
+box.sk,Korsan İçerik / Warez,Arama Motorları,0.987,0.0001,ut1
+bttrack.com,Korsan İçerik / Warez,Geliştirici Araçları / API,0.987,0.0,ut1
+fandango.com,Korsan İçerik / Warez,Sinema / TV,0.991,0.0006,ut1
+gamecopyworld.com,Korsan İçerik / Warez,Oyun (Gaming),0.953,0.0043,ut1
+kat.ph,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.977,0.0005,ut1
+kickass.to,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.932,0.006,ut1
+nexusgames.to,Korsan İçerik / Warez,Oyun (Gaming),0.985,0.0008,ut1
+fgtd.online,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.908,0.0051,ut1
+shorturl.com,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.986,0.0009,ut1
+thepiratebay.org,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.98,0.0022,ut1
+thepiratebay.se,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.973,0.0008,ut1
+tfile.me,Korsan İçerik / Warez,Kumar / Bahis,0.954,0.0005,ut1
+thejigsawpuzzles.com,Korsan İçerik / Warez,Oyun (Gaming),0.952,0.0069,ut1
+toplist.cz,Korsan İçerik / Warez,Oyun (Gaming),0.985,0.0005,ut1
+coindesk.com,Ekonomi Haberleri,Kripto Para,0.976,0.0038,ut1
+iqoption.com,Kripto Para,Yatırım / Borsa,0.983,0.0008,ut1
+csgoroll.com,Kumar / Bahis,Oyun (Gaming),0.981,0.0073,ut1
+livescore.in,Kumar / Bahis,Spor Haberleri,0.983,0.005,ut1
+resultados-futbol.com,Kumar / Bahis,Spor Haberleri,0.919,0.0334,ut1
+taptap.io,Kumar / Bahis,Oyun (Gaming),0.991,0.0009,ut1
+arcelik.com.tr,Kurumsal / Şirket Siteleri,Teknoloji Haberleri,0.92,0.0012,llm_search
+perezhilton.com,Yetişkin İçerik,Magazin / Dedikodu,0.992,0.0007,llm_search
+babel.com,Mesajlaşma,Arkadaşlık / Flört,0.991,0.0005,ut1
+big-kiss.com,Mesajlaşma,Arkadaşlık / Flört,0.98,0.0008,ut1
+chapatiz.com,Mesajlaşma,Sosyal Ağ / Topluluk,0.974,0.0023,ut1
+chatroulette.com,Yetişkin İçerik,Mesajlaşma,0.99,0.0026,ut1
+chatiw.me,Mesajlaşma,Arkadaşlık / Flört,0.968,0.0033,ut1
+kiwibox.com,Mesajlaşma,Yetişkin İçerik,0.964,0.0078,ut1
+racewarkingdoms.com,Mesajlaşma,Yetişkin İçerik,0.906,0.0176,ut1
+logo.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.956,0.0012,llm_search
+mikro.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.977,0.0007,llm_search
+sage.com,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.97,0.0011,llm_search
+uyumsoft.com,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.982,0.0009,llm_search
+waveapps.com,Muhasebe / Vergi,Yatırım / Borsa,0.991,0.0002,llm_search
+bnp.net,Nefret Söylemi,Yetişkin İçerik,0.992,0.0003,ut1
+fpp.co.uk,Nefret Söylemi,Kütüphane / Referans,0.903,0.0106,ut1
+godhatesfags.com,Nefret Söylemi,Din / Maneviyat,0.984,0.0014,ut1
+gorecenter.com,Nefret Söylemi,Yetişkin İçerik,0.986,0.0002,ut1
+hoffman-info.com,Nefret Söylemi,Blog / Kişisel Yayıncılık,0.964,0.0012,ut1
+iahushua.com,Nefret Söylemi,Din / Maneviyat,0.981,0.002,ut1
+jungefreiheit.de,Nefret Söylemi,Genel / Yerel Haber,0.937,0.0005,ut1
+metapedia.org,Nefret Söylemi,Kütüphane / Referans,0.99,0.0001,ut1
+milgear.fi,Nefret Söylemi,Silah,0.993,0.0,ut1
+nseuropa.org,Nefret Söylemi,Blog / Kişisel Yayıncılık,0.921,0.007,ut1
+oikrach.com,Nefret Söylemi,Yetişkin İçerik,0.9,0.0017,ut1
+vanguardnewsnetwork.com,Nefret Söylemi,Sosyal Ağ / Topluluk,0.982,0.0003,ut1
+codecademy.com,Online Eğitim,Geliştirici Araçları / API,0.942,0.0139,llm_search
+byjus.com,Oyun (Gaming),Online Eğitim,0.995,0.0001,ut1
+covers.com,Oyun (Gaming),Kumar / Bahis,0.95,0.0114,ut1
+crushon.ai,Oyun (Gaming),Mesajlaşma,0.991,0.0002,ut1
+home.blog,Oyun (Gaming),Blog / Kişisel Yayıncılık,0.975,0.0001,ut1
+mediago.io,Oyun (Gaming),Reklam / Analitik Ağları,0.988,0.0003,ut1
+obsproject.com,Oyun (Gaming),Video Streaming,0.921,0.011,ut1
+prodigygame.com,Online Eğitim,Oyun (Gaming),0.985,0.0004,ut1
+razer.com,Oyun (Gaming),E-ticaret / Elektronik,0.959,0.0031,ut1
+wikia.com,Oyun (Gaming),Sosyal Ağ / Topluluk,0.979,0.0076,ut1
+savefrom.net,Proxy / VPN / Anonimleştirici,Video Streaming,0.979,0.0001,ut1
+adscale.de,Reklam / Analitik Ağları,Din / Maneviyat,0.981,0.0004,ut1
+criteo.com,Reklam / Analitik Ağları,Proxy / VPN / Anonimleştirici,0.965,0.0053,ut1
+informer.com,Reklam / Analitik Ağları,Geliştirici Araçları / API,0.975,0.0008,ut1
+outbrain.com,Reklam / Analitik Ağları,Proxy / VPN / Anonimleştirici,0.967,0.0071,ut1
+trafficjunky.net,Reklam / Analitik Ağları,Yetişkin İçerik,0.994,0.0001,ut1
+drugs.com,Sağlık / Tıp,Uyuşturucu,0.986,0.0024,llm_search
+everydayhealth.com,Sağlık / Tıp,Beslenme / Diyet,0.902,0.0312,llm_search
+verywellhealth.com,Sağlık / Tıp,Beslenme / Diyet,0.963,0.0094,llm_search
+deadline.com,Sinema / TV,Magazin / Dedikodu,0.98,0.003,llm_search
+prudential.com,Bankacılık / Sigorta,Yatırım / Borsa,0.983,0.0075,llm_search
+unicef.org,Sivil Toplum / STK,Ebeveynlik / Aile,0.971,0.0058,llm_search
+bebo.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.937,0.0412,ut1
+bebee.com,Sosyal Ağ / Topluluk,Kariyer / İş Bulma,0.981,0.0007,ut1
+couchsurfing.com,Seyahat / Turizm,Sosyal Ağ / Topluluk,0.905,0.0002,llm_search
+digg.com,Proxy / VPN / Anonimleştirici,Teknoloji Haberleri,0.985,0.0006,ut1
+faithlife.com,Sosyal Ağ / Topluluk,Din / Maneviyat,0.987,0.0003,ut1
+momjunction.com,Sosyal Ağ / Topluluk,Ebeveynlik / Aile,0.991,0.0001,ut1
+multiply.com,Sosyal Ağ / Topluluk,Reklam / Analitik Ağları,0.981,0.0008,ut1
+mylife.com,Sosyal Ağ / Topluluk,Magazin / Dedikodu,0.983,0.0018,ut1
+stylecaster.com,Sosyal Ağ / Topluluk,Magazin / Dedikodu,0.992,0.0001,ut1
+threadless.com,Sosyal Ağ / Topluluk,E-ticaret / Elektronik,0.963,0.0039,ut1
+xing.com,Sosyal Ağ / Topluluk,Kariyer / İş Bulma,0.982,0.0009,ut1
+9to5mac.com,Teknoloji Haberleri,Magazin / Dedikodu,0.992,0.0001,llm_search
+deoxy.org,Uyuşturucu,Magazin / Dedikodu,0.965,0.0027,ut1
+dextroverse.org,Uyuşturucu,Oyun (Gaming),0.964,0.0001,ut1
+infomaniak.com,Webmail / E-posta,Yazılım / Bulut Hizmetleri,0.928,0.026,ut1
+mail2web.com,Webmail / E-posta,Hosting / Domain,0.991,0.0009,ut1
+foreks.com,Ekonomi Haberleri,Yatırım / Borsa,0.968,0.0166,llm_search
+atlassian.com,Geliştirici Araçları / API,Mesajlaşma,0.983,0.001,llm_search
+beboo.ru,Yetişkin İçerik,Arkadaşlık / Flört,0.992,0.0011,ut1
+match.com,Yetişkin İçerik,Arkadaşlık / Flört,0.99,0.0024,ut1
+nyaa.si,Yetişkin İçerik,Proxy / VPN / Anonimleştirici,0.973,0.0002,ut1
+okcupid.com,Yetişkin İçerik,Arkadaşlık / Flört,0.988,0.0022,ut1
+pixiv.net,Yetişkin İçerik,Mesajlaşma,0.959,0.0085,ut1
+stripchat.com,Yetişkin İçerik,Mesajlaşma,0.987,0.0061,ut1
+columbia.edu,Kütüphane / Referans,Üniversite / Akademik,0.99,0.0001,llm_search
+ebay.com,Otomotiv / İkinci El,E-ticaret / Elektronik,0.956,0.025,llm_search
+olx.com,Otomotiv / İkinci El,E-ticaret / Elektronik,0.957,0.0121,llm_search
+sahibinden.com,Otomotiv / İkinci El,Emlak,0.992,0.0009,llm_search
+brown-forman.com,Alkol,Kurumsal / Şirket Siteleri,0.987,0.0004,llm_search
+mail.ru,Arama Motorları,Webmail / E-posta,0.991,0.0004,llm_search
+2backpage.com,Arkadaşlık / Flört,Otomotiv / İkinci El,0.918,0.0017,ut1
+bachpan.com,Arkadaşlık / Flört,Din / Maneviyat,0.907,0.002,ut1
+christianmingle.com,Arkadaşlık / Flört,Din / Maneviyat,0.982,0.0002,ut1
+imvu.com,Arkadaşlık / Flört,Mesajlaşma,0.989,0.0007,ut1
+kleo.ru,Arkadaşlık / Flört,Magazin / Dedikodu,0.983,0.0003,ut1
+knuddelscom.de,Arkadaşlık / Flört,Mesajlaşma,0.98,0.0037,ut1
+meebo.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.934,0.0043,ut1
+meetup.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.988,0.0021,ut1
+odnoklassniki.ru,Arkadaşlık / Flört,Sosyal Ağ / Topluluk,0.925,0.0081,ut1
+nmk.co.in,Arkadaşlık / Flört,Kariyer / İş Bulma,0.978,0.0003,ut1
+testname.me,Arkadaşlık / Flört,Oyun (Gaming),0.985,0.0001,ut1
+voyancealice.com,Arkadaşlık / Flört,Video Streaming,0.905,0.0002,ut1
+wamba.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.99,0.0009,ut1
+e-i.com,Bankacılık / Sigorta,Ekonomi Haberleri,0.922,0.017,ut1
+ocala.com,Bankacılık / Sigorta,Genel / Yerel Haber,0.99,0.0004,ut1
+staples.ca,Bankacılık / Sigorta,E-ticaret / Elektronik,0.983,0.0011,ut1
+wegmans.com,Bankacılık / Sigorta,E-ticaret / Elektronik,0.973,0.0019,ut1
+weebly.com,Hosting / Domain,Blog / Kişisel Yayıncılık,0.903,0.045,llm_search
+va.gov,Devlet Kurumları,Askeri / Savunma,0.989,0.0005,llm_search
+adorebeauty.com.au,E-ticaret / Elektronik,Güzellik / Kozmetik,0.993,0.001,ut1
+airsofthouse.cz,E-ticaret / Elektronik,Silah,0.993,0.0003,ut1
+armiusate.it,E-ticaret / Elektronik,Silah,0.991,0.0012,ut1
+armysurplusworld.com,E-ticaret / Elektronik,Askeri / Savunma,0.991,0.0006,ut1
+aubade.com,E-ticaret / Elektronik,Yetişkin İçerik,0.993,0.0001,ut1
+audion.fm,E-ticaret / Elektronik,Reklam / Analitik Ağları,0.982,0.0003,ut1
+autotrader.ca,E-ticaret / Elektronik,Otomotiv / İkinci El,0.992,0.0007,ut1
+autoweb.com,E-ticaret / Elektronik,Otomotiv / İkinci El,0.988,0.0012,ut1
+azarius.nl,E-ticaret / Elektronik,Uyuşturucu,0.992,0.0004,ut1
+bbr.com,E-ticaret / Elektronik,Alkol,0.992,0.0,ut1
+beauteprivee.fr,E-ticaret / Elektronik,Güzellik / Kozmetik,0.932,0.0192,ut1
+beautybase.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.993,0.0011,ut1
+begadi.com,E-ticaret / Elektronik,Silah,0.994,0.0011,ut1
+biggreenegg.com,E-ticaret / Elektronik,Uyuşturucu,0.962,0.0009,ut1
+blissworld.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.976,0.0091,ut1
+bobbibrowncosmetics.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.993,0.0006,ut1
+bravissimo.com,E-ticaret / Elektronik,Yetişkin İçerik,0.989,0.0006,ut1
+buysnus.com,E-ticaret / Elektronik,Tütün,0.994,0.0004,ut1
+buy.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.995,0.0004,ut1
+coldsteel.com,E-ticaret / Elektronik,Silah,0.971,0.0187,ut1
+copper.com,E-ticaret / Elektronik,Yazılım / Bulut Hizmetleri,0.942,0.0003,ut1
+coronacigar.com,E-ticaret / Elektronik,Tütün,0.993,0.0005,ut1
+customizedgirl.com,E-ticaret / Elektronik,Yetişkin İçerik,0.947,0.0098,ut1
+dotcosmeticos.com.br,E-ticaret / Elektronik,Güzellik / Kozmetik,0.991,0.0014,ut1
+e-outdoor.co.uk,E-ticaret / Elektronik,Kumar / Bahis,0.991,0.0001,ut1
+ebuyclub.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.995,0.0007,ut1
+eden.co.uk,E-ticaret / Elektronik,Din / Maneviyat,0.985,0.0002,ut1
+etam.com,E-ticaret / Elektronik,Yetişkin İçerik,0.97,0.0069,ut1
+finalemusic.com,E-ticaret / Elektronik,Müzik,0.977,0.0003,ut1
+finishline.com,E-ticaret / Elektronik,Spor Haberleri,0.964,0.0018,ut1
+fitshop.de,E-ticaret / Elektronik,Fitness / Spor Salonu,0.992,0.0007,ut1
+fitnessfactory.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.993,0.0004,ut1
+forever21.com,Giyim / Moda,E-ticaret / Elektronik,0.964,0.0016,ut1
+foto.ru,E-ticaret / Elektronik,Sosyal Ağ / Topluluk,0.977,0.0005,ut1
+fragrancedirect.co.uk,E-ticaret / Elektronik,Güzellik / Kozmetik,0.993,0.0006,ut1
+fragrancenet.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.989,0.0031,ut1
+grafs.com,E-ticaret / Elektronik,Silah,0.993,0.0014,ut1
+gsmserver.com,E-ticaret / Elektronik,Geliştirici Araçları / API,0.967,0.0001,ut1
+gympart.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.993,0.0005,ut1
+holts.com,E-ticaret / Elektronik,Tütün,0.991,0.0009,ut1
+hunkemoller.com,E-ticaret / Elektronik,Yetişkin İçerik,0.994,0.0001,ut1
+majestic.co.uk,E-ticaret / Elektronik,Alkol,0.992,0.0,ut1
+maxmovie.com,E-ticaret / Elektronik,Sinema / TV,0.974,0.0006,ut1
+militaria.pl,E-ticaret / Elektronik,Askeri / Savunma,0.912,0.0043,ut1
+mothercare.com,E-ticaret / Elektronik,Ebeveynlik / Aile,0.99,0.0003,ut1
+mostlymusic.com,E-ticaret / Elektronik,Din / Maneviyat,0.983,0.0002,ut1
+motorbooks.co.uk,E-ticaret / Elektronik,Kumar / Bahis,0.991,0.0001,ut1
+musicroom.com,E-ticaret / Elektronik,Müzik,0.98,0.0003,ut1
+norauto.fr,E-ticaret / Elektronik,Otomotiv / İkinci El,0.984,0.0021,ut1
+nobleknight.com,E-ticaret / Elektronik,Oyun (Gaming),0.958,0.0108,ut1
+northerner.com,E-ticaret / Elektronik,Tütün,0.987,0.0041,ut1
+nuerburgring.de,E-ticaret / Elektronik,Spor Haberleri,0.938,0.0021,ut1
+parfym.se,E-ticaret / Elektronik,Güzellik / Kozmetik,0.992,0.0013,ut1
+perfume.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.969,0.0169,ut1
+perfumeria.pl,E-ticaret / Elektronik,Güzellik / Kozmetik,0.945,0.0325,ut1
+promovacances.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.976,0.0021,ut1
+promobit.com.br,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.994,0.0005,ut1
+r2sports.com,E-ticaret / Elektronik,Oyun (Gaming),0.987,0.0004,ut1
+rituals.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.993,0.0006,ut1
+sailnet.com,E-ticaret / Elektronik,Sosyal Ağ / Topluluk,0.982,0.0003,ut1
+soletreadmills.com,E-ticaret / Elektronik,Fitness / Spor Salonu,0.993,0.0004,ut1
+stand-prive.com,E-ticaret / Elektronik,Magazin / Dedikodu,0.988,0.0007,ut1
+tanbooks.com,E-ticaret / Elektronik,Din / Maneviyat,0.983,0.0002,ut1
+theperfumespot.com,E-ticaret / Elektronik,Güzellik / Kozmetik,0.932,0.0431,ut1
+trivago.com.br,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.983,0.0056,ut1
+wanteeed.com,E-ticaret / Elektronik,Kupon / İndirim Siteleri,0.993,0.0009,ut1
+bis.org,Ekonomi Haberleri,Bankacılık / Sigorta,0.969,0.0008,llm_search
+worldbank.org,Ekonomi Haberleri,Bankacılık / Sigorta,0.975,0.0015,llm_search
+cimri.com,Kupon / İndirim Siteleri,E-ticaret / Elektronik,0.966,0.0096,llm_search
+philips.com,E-ticaret / Elektronik,Kurumsal / Şirket Siteleri,0.907,0.0076,llm_search
+communicationtube.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.97,0.0111,ut1
+msn2go.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.992,0.0004,ut1
+amomama.com,Genel / Yerel Haber,Magazin / Dedikodu,0.993,0.0004,ut1
+antiwar.com,Genel / Yerel Haber,Nefret Söylemi,0.949,0.0005,ut1
+challenges.fr,Genel / Yerel Haber,Ekonomi Haberleri,0.955,0.0323,ut1
+canoe.ca,Genel / Yerel Haber,Kumar / Bahis,0.988,0.0002,ut1
+inforum.com,Genel / Yerel Haber,Sosyal Ağ / Topluluk,0.986,0.0004,ut1
+marksandspencer.com,Giyim / Moda,E-ticaret / Elektronik,0.913,0.0485,llm_search
+selfridges.com,Giyim / Moda,E-ticaret / Elektronik,0.981,0.0014,llm_search
+underarmour.com,Giyim / Moda,E-ticaret / Elektronik,0.98,0.0012,llm_search
+victoriassecret.com,Giyim / Moda,Yetişkin İçerik,0.98,0.0002,llm_search
+ovh.com,Hosting / Domain,Yazılım / Bulut Hizmetleri,0.984,0.0033,llm_search
+uslegalforms.com,Hukuk / Avukatlık,Webmail / E-posta,0.94,0.0004,llm_search
+autoincanfoisontex.web.app,Kariyer / İş Bulma,Phishing,0.988,0.0025,ut1
+balanceathlete.com,Kariyer / İş Bulma,Phishing,0.985,0.0033,ut1
+bankingindiaupdate.com,Kariyer / İş Bulma,Bankacılık / Sigorta,0.984,0.0017,ut1
+bartonical.com,Kariyer / İş Bulma,Alkol,0.987,0.0005,ut1
+beesocial.me,Kariyer / İş Bulma,Reklam / Analitik Ağları,0.982,0.0003,ut1
+bialettihandwinkel.com,Kariyer / İş Bulma,E-ticaret / Elektronik,0.945,0.0122,ut1
+bizstack.space,Kariyer / İş Bulma,Yazılım / Bulut Hizmetleri,0.92,0.0027,ut1
+cash-economy.top,Kariyer / İş Bulma,Ekonomi Haberleri,0.973,0.0115,ut1
+centrolinguisticorobert.com,Kariyer / İş Bulma,Dil Öğrenme,0.98,0.0003,ut1
+cmturismo.com.br,Kariyer / İş Bulma,Seyahat / Turizm,0.992,0.0005,ut1
+discasino777.fr,Kariyer / İş Bulma,Kumar / Bahis,0.981,0.0044,ut1
+dijitalvagon.com,Kariyer / İş Bulma,Reklam / Analitik Ağları,0.991,0.0002,ut1
+dravenquilostheramia.forum,Kariyer / İş Bulma,Sosyal Ağ / Topluluk,0.983,0.0003,ut1
+ebylet-podsiadlo.com,Kariyer / İş Bulma,Phishing,0.956,0.026,ut1
+eu-schnel.com,Kariyer / İş Bulma,Bankacılık / Sigorta,0.975,0.0029,ut1
+farmingtondewdays.com,Kariyer / İş Bulma,Kumar / Bahis,0.915,0.005,ut1
+fingercuffs.net,Kariyer / İş Bulma,Blog / Kişisel Yayıncılık,0.948,0.0005,ut1
+fuxuplaniryv.pro,Kariyer / İş Bulma,Kumar / Bahis,0.99,0.0004,ut1
+gbb42.com,Kariyer / İş Bulma,Sinema / TV,0.987,0.0004,ut1
+gdcapitalbank.com,Kariyer / İş Bulma,Bankacılık / Sigorta,0.944,0.0098,ut1
+global-financialba.com,Kariyer / İş Bulma,Bankacılık / Sigorta,0.953,0.0115,ut1
+goldenwatches.fr,Kariyer / İş Bulma,Phishing,0.923,0.0256,ut1
+hablaenpublicoya.com,Kariyer / İş Bulma,Mesajlaşma,0.991,0.0001,ut1
+hallowedmilky.com,Kariyer / İş Bulma,Uyuşturucu,0.986,0.0003,ut1
+harmony-bitspire-pt.com,Kariyer / İş Bulma,Phishing,0.901,0.0423,ut1
+openlibrary.org,Kitap / E-kitap,Kütüphane / Referans,0.989,0.0002,llm_search
+waterstones.com,Kitap / E-kitap,E-ticaret / Elektronik,0.982,0.0021,llm_search
+1kif.com,Korsan İçerik / Warez,Yetişkin İçerik,0.966,0.0003,ut1
+binnewsgroup.com,Korsan İçerik / Warez,Blog / Kişisel Yayıncılık,0.988,0.0,ut1
+genmirror.com,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.99,0.0005,ut1
+idope.hair,Korsan İçerik / Warez,Magazin / Dedikodu,0.976,0.0004,ut1
+pirateiro.com,Korsan İçerik / Warez,Phishing,0.956,0.0004,ut1
+pirvox.net,Korsan İçerik / Warez,Sinema / TV,0.958,0.0199,ut1
+serialsws.org,Korsan İçerik / Warez,Kumar / Bahis,0.982,0.0002,ut1
+bitcanna.io,Kripto Para,Uyuşturucu,0.993,0.0002,ut1
+etoro.com,Kripto Para,Yatırım / Borsa,0.965,0.0187,ut1
+clickadu.com,Kumar / Bahis,Reklam / Analitik Ağları,0.984,0.0003,ut1
+football365.fr,Kumar / Bahis,Spor Haberleri,0.994,0.0006,ut1
+foxwoods.com,Kumar / Bahis,Magazin / Dedikodu,0.925,0.0135,ut1
+games.co.uk,Kumar / Bahis,Oyun (Gaming),0.983,0.0083,ut1
+mpl.live,Kumar / Bahis,Oyun (Gaming),0.971,0.0178,ut1
+3m.com,Kurumsal / Şirket Siteleri,Teknoloji Haberleri,0.961,0.0049,llm_search
+danone.com,Kurumsal / Şirket Siteleri,Beslenme / Diyet,0.962,0.0083,llm_search
+dogus.com.tr,Kurumsal / Şirket Siteleri,Yazılım / Bulut Hizmetleri,0.944,0.0004,llm_search
+mondelezinternational.com,Kurumsal / Şirket Siteleri,E-ticaret / Elektronik,0.954,0.0033,llm_search
+investopedia.com,Ekonomi Haberleri,Yatırım / Borsa,0.991,0.0018,llm_search
+reference.com,Kütüphane / Referans,Arama Motorları,0.986,0.002,llm_search
+certinia.com,Muhasebe / Vergi,Yatırım / Borsa,0.985,0.0001,llm_search
+zoho.com,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.977,0.0004,llm_search
+missiontoisrael.org,Nefret Söylemi,Din / Maneviyat,0.984,0.0017,ut1
+scripturesforamerica.org,Nefret Söylemi,Din / Maneviyat,0.95,0.0156,ut1
+treehouse.com,Online Eğitim,Geliştirici Araçları / API,0.924,0.0148,llm_search
+4dsply.com,Oyun (Gaming),Reklam / Analitik Ağları,0.988,0.0003,ut1
+5e.tools,Oyun (Gaming),Alkol,0.95,0.0015,ut1
+amplify.com,Oyun (Gaming),Online Eğitim,0.964,0.0008,ut1
+applovin.com,Oyun (Gaming),Reklam / Analitik Ağları,0.981,0.0012,ut1
+avsim.com,Oyun (Gaming),Sosyal Ağ / Topluluk,0.975,0.0018,ut1
+azerion.com,Oyun (Gaming),Reklam / Analitik Ağları,0.927,0.0163,ut1
+bdimg.com,Oyun (Gaming),Arama Motorları,0.984,0.0002,ut1
+bmuv.de,Oyun (Gaming),Devlet Kurumları,0.986,0.0002,ut1
+bukkit.org,Oyun (Gaming),Sosyal Ağ / Topluluk,0.983,0.0025,ut1
+byxatab.com,Oyun (Gaming),Korsan İçerik / Warez,0.965,0.0117,ut1
+bulletstrike.com,Oyun (Gaming),Silah,0.989,0.0001,ut1
+codingame.com,Oyun (Gaming),Geliştirici Araçları / API,0.983,0.0005,ut1
+cpmstar.com,Oyun (Gaming),Reklam / Analitik Ağları,0.991,0.0003,ut1
+ctlottery.org,Oyun (Gaming),Kumar / Bahis,0.964,0.0167,ut1
+direct.me,Oyun (Gaming),Proxy / VPN / Anonimleştirici,0.928,0.0008,ut1
+disboard.org,Oyun (Gaming),Sosyal Ağ / Topluluk,0.956,0.0212,ut1
+disneystore.co.uk,Oyun (Gaming),E-ticaret / Elektronik,0.986,0.0011,ut1
+eduten.com,Oyun (Gaming),Online Eğitim,0.985,0.0018,ut1
+enjin.com,Oyun (Gaming),Kripto Para,0.986,0.0002,ut1
+everybodywiki.com,Oyun (Gaming),Kütüphane / Referans,0.969,0.0059,ut1
+fotoscapes.com,Oyun (Gaming),Magazin / Dedikodu,0.947,0.0021,ut1
+gametwist.com,Oyun (Gaming),Kumar / Bahis,0.988,0.0037,ut1
+gdbrowser.com,Oyun (Gaming),Geliştirici Araçları / API,0.989,0.0002,ut1
+goldenheartsgames.com,Oyun (Gaming),Kumar / Bahis,0.986,0.0065,ut1
+gtaforums.com,Oyun (Gaming),Sosyal Ağ / Topluluk,0.979,0.0069,ut1
+inschool.fi,Oyun (Gaming),Online Eğitim,0.972,0.0034,ut1
+jeulia.com,Oyun (Gaming),E-ticaret / Elektronik,0.956,0.001,ut1
+jogatina.com,Oyun (Gaming),Kumar / Bahis,0.953,0.0166,ut1
+lingojam.com,Oyun (Gaming),Dil Öğrenme,0.982,0.0003,ut1
+madmuscles.com,Oyun (Gaming),Fitness / Spor Salonu,0.992,0.0001,ut1
+masslottery.com,Oyun (Gaming),Kumar / Bahis,0.974,0.0085,ut1
+mplayerhq.hu,Oyun (Gaming),Sinema / TV,0.959,0.0144,ut1
+mrbetgames.com,Oyun (Gaming),Kumar / Bahis,0.989,0.001,ut1
+mufgamericas.com,Oyun (Gaming),Bankacılık / Sigorta,0.986,0.0001,ut1
+namu.la,Oyun (Gaming),Kütüphane / Referans,0.966,0.0035,ut1
+new-casino.games,Oyun (Gaming),Kumar / Bahis,0.989,0.0033,ut1
+nhentai.to,Oyun (Gaming),Yetişkin İçerik,0.989,0.0001,ut1
+nothing.tech,Oyun (Gaming),Teknoloji Haberleri,0.922,0.0073,ut1
+novelai.net,Oyun (Gaming),Kitap / E-kitap,0.977,0.0014,ut1
+pcgamestorrents.com,Oyun (Gaming),Korsan İçerik / Warez,0.99,0.0012,ut1
+playcasinoonline.ca,Oyun (Gaming),Kumar / Bahis,0.99,0.0018,ut1
+playground.xyz,Oyun (Gaming),Reklam / Analitik Ağları,0.982,0.0006,ut1
+poe.com,Oyun (Gaming),Mesajlaşma,0.992,0.0002,ut1
+postcodelottery.co.uk,Oyun (Gaming),Kumar / Bahis,0.916,0.0402,ut1
+pr0gramm.com,Oyun (Gaming),Yetişkin İçerik,0.995,0.0001,ut1
+pragmaticplay.com,Oyun (Gaming),Kumar / Bahis,0.983,0.008,ut1
+roosterteeth.com,Oyun (Gaming),Spor Haberleri,0.97,0.0038,ut1
+sfl.gl,Oyun (Gaming),Proxy / VPN / Anonimleştirici,0.97,0.0002,ut1
+spicychat.ai,Oyun (Gaming),Mesajlaşma,0.952,0.0185,ut1
+spigotmc.org,Oyun (Gaming),Proxy / VPN / Anonimleştirici,0.903,0.0179,ut1
+starzplay.com,Oyun (Gaming),Webmail / E-posta,0.94,0.0002,ut1
+sweatco.in,Oyun (Gaming),Kripto Para,0.96,0.0007,ut1
+thesims3.com,Oyun (Gaming),Sosyal Ağ / Topluluk,0.963,0.0153,ut1
+tibiawiki.com.br,Oyun (Gaming),Kütüphane / Referans,0.976,0.0027,ut1
+topspeed.com,Oyun (Gaming),Otomotiv / İkinci El,0.952,0.0008,ut1
+transperfect.com,Oyun (Gaming),Dil Öğrenme,0.987,0.0003,ut1
+uploadhaven.com,Oyun (Gaming),Yazılım / Bulut Hizmetleri,0.981,0.0005,ut1
+vogueplay.com,Oyun (Gaming),Kumar / Bahis,0.991,0.0014,ut1
+webtekno.com,Oyun (Gaming),Teknoloji Haberleri,0.991,0.0006,llm_search
+whatscookingamerica.net,Oyun (Gaming),Beslenme / Diyet,0.992,0.0,ut1
+wikiru.jp,Oyun (Gaming),Kütüphane / Referans,0.991,0.001,ut1
+windrawwin.com,Oyun (Gaming),Kumar / Bahis,0.983,0.0051,ut1
+wizardofodds.com,Oyun (Gaming),Kumar / Bahis,0.985,0.0047,ut1
+yt.be,Oyun (Gaming),Video Streaming,0.979,0.0011,ut1
+alemsohbet.net,Proxy / VPN / Anonimleştirici,Arkadaşlık / Flört,0.98,0.0009,ut1
+bizimmekan.com,Proxy / VPN / Anonimleştirici,Arkadaşlık / Flört,0.986,0.0006,ut1
+hidebux.com,Proxy / VPN / Anonimleştirici,Phishing,0.921,0.0029,ut1
+islands-turkey.com,Proxy / VPN / Anonimleştirici,Dil Öğrenme,0.99,0.0001,ut1
+katleen-voyance.com,Proxy / VPN / Anonimleştirici,Magazin / Dedikodu,0.948,0.0021,ut1
+othergate.com,Proxy / VPN / Anonimleştirici,Oyun (Gaming),0.981,0.0002,ut1
+sierraspace.com,Proxy / VPN / Anonimleştirici,Askeri / Savunma,0.989,0.0006,ut1
+supertokens.com,Proxy / VPN / Anonimleştirici,Kripto Para,0.98,0.0006,ut1
+torrentprivacy.com,Proxy / VPN / Anonimleştirici,Korsan İçerik / Warez,0.985,0.0037,ut1
+xnxx.com,Proxy / VPN / Anonimleştirici,Yetişkin İçerik,0.994,0.0001,ut1
+iadvize.com,Reklam / Analitik Ağları,Ekonomi Haberleri,0.987,0.0001,ut1
+vidora.com,Reklam / Analitik Ağları,Online Eğitim,0.932,0.0009,ut1
+bupa.co.uk,Sağlık / Tıp,Bankacılık / Sigorta,0.944,0.0145,llm_search
+health.com,Sağlık / Tıp,Beslenme / Diyet,0.911,0.0314,llm_search
+goodrx.com,Sağlık / Tıp,Kupon / İndirim Siteleri,0.992,0.0003,llm_search
+rxlist.com,Sağlık / Tıp,Uyuşturucu,0.984,0.003,llm_search
+who.int,Sağlık / Tıp,Devlet Kurumları,0.95,0.0015,llm_search
+ew.com,Sinema / TV,Magazin / Dedikodu,0.98,0.0042,llm_search
+mercycorps.org,Sivil Toplum / STK,Uyuşturucu,0.985,0.0003,llm_search
+techsoup.org,Sivil Toplum / STK,Teknoloji Haberleri,0.977,0.0001,llm_search
+blogoscoped.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.961,0.0082,ut1
+cozycot.com,Sosyal Ağ / Topluluk,Güzellik / Kozmetik,0.992,0.0,ut1
+designbump.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.97,0.0047,ut1
+dealigg.com,Sosyal Ağ / Topluluk,Kupon / İndirim Siteleri,0.995,0.0001,ut1
+curriki.org,Sosyal Ağ / Topluluk,Online Eğitim,0.993,0.0001,ut1
+ensiting.com,Sosyal Ağ / Topluluk,Yazılım / Bulut Hizmetleri,0.953,0.0045,ut1
+earnersclub.net,Sosyal Ağ / Topluluk,Kumar / Bahis,0.977,0.0001,ut1
+faces.com,Sosyal Ağ / Topluluk,Güzellik / Kozmetik,0.993,0.0,ut1
+filmcrave.com,Sosyal Ağ / Topluluk,Sinema / TV,0.991,0.0001,ut1
+gays.com,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.967,0.0032,ut1
+habbo.ru,Sosyal Ağ / Topluluk,Oyun (Gaming),0.959,0.0183,ut1
+lawyrs.net,Sosyal Ağ / Topluluk,Hukuk / Avukatlık,0.994,0.0,ut1
+shelfari.com,Sosyal Ağ / Topluluk,Kitap / E-kitap,0.969,0.0012,ut1
+whaller.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.964,0.0144,ut1
+wobblog.com,Sosyal Ağ / Topluluk,Blog / Kişisel Yayıncılık,0.988,0.001,ut1
+threatpost.com,Teknoloji Haberleri,Silah,0.939,0.0041,llm_search
+geneva.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.989,0.0032,llm_search
+dunhill.com,Tütün,E-ticaret / Elektronik,0.973,0.0003,llm_search
+beerinfo.com,Uyuşturucu,Alkol,0.955,0.0082,ut1
+bongshop.co.uk,Uyuşturucu,E-ticaret / Elektronik,0.976,0.0004,ut1
+greatfulhead.com,Uyuşturucu,Yetişkin İçerik,0.993,0.0001,ut1
+procannabis.com,Uyuşturucu,Tütün,0.992,0.0007,ut1
+thefane.org,Uyuşturucu,Kumar / Bahis,0.963,0.0005,ut1
+twilio.com,Geliştirici Araçları / API,Mesajlaşma,0.987,0.0009,llm_search
+asiafriendfinder.com,Yetişkin İçerik,Arkadaşlık / Flört,0.927,0.0077,ut1
+badgirlsbible.com,Yetişkin İçerik,Din / Maneviyat,0.982,0.0001,ut1
+benaughty.com,Yetişkin İçerik,Arkadaşlık / Flört,0.99,0.0029,ut1
+bigrock.com,Yetişkin İçerik,Hosting / Domain,0.942,0.0003,ut1
+bongacams.com,Yetişkin İçerik,Mesajlaşma,0.99,0.0031,ut1
+bongacams11.com,Yetişkin İçerik,Mesajlaşma,0.99,0.0031,ut1
+bookofmatches.com,Yetişkin İçerik,Arkadaşlık / Flört,0.989,0.003,ut1
+brazilcupid.com,Yetişkin İçerik,Arkadaşlık / Flört,0.981,0.0071,ut1
+break.com,Yetişkin İçerik,Kumar / Bahis,0.989,0.0001,ut1
+breakingnews.ie,Yetişkin İçerik,Genel / Yerel Haber,0.956,0.0003,ut1
+cannabis.net,Yetişkin İçerik,Uyuşturucu,0.994,0.0001,ut1
+casinomeister.com,Yetişkin İçerik,Kumar / Bahis,0.99,0.0001,ut1
+celebitchy.com,Yetişkin İçerik,Magazin / Dedikodu,0.993,0.0007,ut1
+celebrityamateur.com,Yetişkin İçerik,Magazin / Dedikodu,0.975,0.0114,ut1
+chat-avenue.com,Yetişkin İçerik,Mesajlaşma,0.976,0.0086,ut1
+chat.com,Yetişkin İçerik,Mesajlaşma,0.992,0.0012,ut1
+chatspin.com,Yetişkin İçerik,Mesajlaşma,0.978,0.0081,ut1
+chatzone.com,Yetişkin İçerik,Arkadaşlık / Flört,0.918,0.0087,ut1
+chicagoreader.com,Yetişkin İçerik,Genel / Yerel Haber,0.99,0.0001,ut1
+clubcooee.com,Yetişkin İçerik,Mesajlaşma,0.991,0.0014,ut1
+comdotgame.com,Yetişkin İçerik,Oyun (Gaming),0.973,0.0005,ut1
+cu2.nl,Yetişkin İçerik,Arkadaşlık / Flört,0.983,0.0075,ut1
+cybermen.com,Yetişkin İçerik,Arkadaşlık / Flört,0.986,0.0041,ut1
+dapr0n.com,Yetişkin İçerik,Proxy / VPN / Anonimleştirici,0.99,0.0002,ut1
+dditscdn.com,Yetişkin İçerik,Proxy / VPN / Anonimleştirici,0.907,0.0004,ut1
+dayz.com,Yetişkin İçerik,Oyun (Gaming),0.989,0.0001,ut1
+dinus.ac.id,Yetişkin İçerik,Üniversite / Akademik,0.976,0.0001,ut1
+dynasty-scans.com,Yetişkin İçerik,Kitap / E-kitap,0.987,0.0005,ut1
+dxlive.com,Yetişkin İçerik,Mesajlaşma,0.943,0.0358,ut1
+empr.com,Yetişkin İçerik,Uyuşturucu,0.976,0.0003,ut1
+esdlife.com,Yetişkin İçerik,Magazin / Dedikodu,0.964,0.0019,ut1
+fanfox.net,Yetişkin İçerik,Kitap / E-kitap,0.988,0.0006,ut1
+fapcam.club,Yetişkin İçerik,Mesajlaşma,0.944,0.0406,ut1
+fasthosts.co.uk,Yetişkin İçerik,Hosting / Domain,0.991,0.0001,ut1
+femalefirst.co.uk,Yetişkin İçerik,Magazin / Dedikodu,0.992,0.0006,ut1
+fling.com,Yetişkin İçerik,Arkadaşlık / Flört,0.991,0.0021,ut1
+freechatnow.com,Yetişkin İçerik,Mesajlaşma,0.98,0.0073,ut1
+friendfinderinc.com,Yetişkin İçerik,Arkadaşlık / Flört,0.977,0.0119,ut1
+gentlove.com,Yetişkin İçerik,Arkadaşlık / Flört,0.963,0.0236,ut1
+hardcoregamer.com,Yetişkin İçerik,Oyun (Gaming),0.988,0.0002,ut1
+heatworld.com,Yetişkin İçerik,Magazin / Dedikodu,0.992,0.0006,ut1
+hawtcelebs.com,Yetişkin İçerik,Magazin / Dedikodu,0.99,0.0022,ut1
+hoxx.com,Yetişkin İçerik,Proxy / VPN / Anonimleştirici,0.991,0.0001,ut1
+idates.com,Yetişkin İçerik,Arkadaşlık / Flört,0.99,0.0026,ut1
+imagetwist.com,Yetişkin İçerik,Yazılım / Bulut Hizmetleri,0.981,0.0002,ut1
+ips.ch,Yetişkin İçerik,Hosting / Domain,0.991,0.0001,ut1
+joyland.ai,Yetişkin İçerik,Mesajlaşma,0.992,0.0015,ut1
+kitty-kats.net,Yetişkin İçerik,Sosyal Ağ / Topluluk,0.975,0.0014,ut1
+kupid.ai,Yetişkin İçerik,Mesajlaşma,0.982,0.0071,ut1
+lablue.de,Yetişkin İçerik,Arkadaşlık / Flört,0.992,0.0014,ut1
+lacuarta.com,Yetişkin İçerik,Genel / Yerel Haber,0.944,0.0004,ut1
+lewdcorner.com,Yetişkin İçerik,Oyun (Gaming),0.99,0.0002,ut1
+livede55.com,Yetişkin İçerik,Mesajlaşma,0.949,0.0283,ut1
+mangadass.com,Yetişkin İçerik,Kitap / E-kitap,0.986,0.0018,ut1
+mangahome.com,Yetişkin İçerik,Kitap / E-kitap,0.989,0.0008,ut1
+matrimoniale.ro,Yetişkin İçerik,Arkadaşlık / Flört,0.992,0.0011,ut1
+mediatakeout.com,Yetişkin İçerik,Magazin / Dedikodu,0.991,0.0013,ut1
+millionairematch.com,Yetişkin İçerik,Arkadaşlık / Flört,0.991,0.002,ut1
+models.com,Yetişkin İçerik,Magazin / Dedikodu,0.976,0.0041,ut1
+modthesims.info,Yetişkin İçerik,Oyun (Gaming),0.98,0.0004,ut1
+mob.com,Yetişkin İçerik,Geliştirici Araçları / API,0.986,0.0001,ut1
+mydates.com,Yetişkin İçerik,Arkadaşlık / Flört,0.987,0.0052,ut1
+mym.fans,Yetişkin İçerik,Sosyal Ağ / Topluluk,0.914,0.0033,ut1
+niceoppai.net,Yetişkin İçerik,Kitap / E-kitap,0.972,0.0028,ut1
+nipissingu.ca,Yetişkin İçerik,Üniversite / Akademik,0.992,0.0001,ut1
+nutaku.com,Yetişkin İçerik,Oyun (Gaming),0.99,0.0002,ut1
+nyugat.hu,Yetişkin İçerik,Genel / Yerel Haber,0.983,0.0002,ut1
+ok.co.uk,Yetişkin İçerik,Magazin / Dedikodu,0.992,0.0007,ut1
+online-casinos.com,Yetişkin İçerik,Kumar / Bahis,0.988,0.0001,ut1
+onlinebootycall.com,Yetişkin İçerik,Arkadaşlık / Flört,0.989,0.0027,ut1
+orchardcorset.com,Yetişkin İçerik,E-ticaret / Elektronik,0.946,0.0011,ut1
+pimpandhost.com,Yetişkin İçerik,Yazılım / Bulut Hizmetleri,0.984,0.0001,ut1
+pornhdmate.com,Yetişkin İçerik,Mesajlaşma,0.985,0.0066,ut1
+recipegirl.com,Yetişkin İçerik,Beslenme / Diyet,0.99,0.0001,ut1
+risp.ru,Yetişkin İçerik,Hosting / Domain,0.975,0.0001,ut1
+scor.dk,Yetişkin İçerik,Arkadaşlık / Flört,0.978,0.012,ut1
+shoepalace.com,Yetişkin İçerik,E-ticaret / Elektronik,0.93,0.0007,ut1
+spencersonline.com,Yetişkin İçerik,E-ticaret / Elektronik,0.971,0.0083,ut1
+stripchat.global,Yetişkin İçerik,Mesajlaşma,0.985,0.0075,ut1
+stripchat.webcam,Yetişkin İçerik,Mesajlaşma,0.991,0.0029,ut1
+sugardaddy.com,Yetişkin İçerik,Arkadaşlık / Flört,0.98,0.0101,ut1
+super.cz,Yetişkin İçerik,Magazin / Dedikodu,0.992,0.0006,ut1
+superencontre.com,Yetişkin İçerik,Arkadaşlık / Flört,0.991,0.0013,ut1
+teenee.com,Yetişkin İçerik,Magazin / Dedikodu,0.979,0.0043,ut1
+thefrisky.com,Yetişkin İçerik,Magazin / Dedikodu,0.943,0.0147,ut1
+time2play.com,Yetişkin İçerik,Kumar / Bahis,0.922,0.0007,ut1
+toonily.me,Yetişkin İçerik,Kitap / E-kitap,0.988,0.0005,ut1
+tokyotosho.info,Yetişkin İçerik,Korsan İçerik / Warez,0.99,0.0002,ut1
+trespass.com,Yetişkin İçerik,E-ticaret / Elektronik,0.98,0.0009,ut1
+unicauca.edu.co,Yetişkin İçerik,Üniversite / Akademik,0.973,0.0002,ut1
+vietnamcupid.com,Yetişkin İçerik,Arkadaşlık / Flört,0.987,0.0045,ut1
+vintag.es,Yetişkin İçerik,Magazin / Dedikodu,0.99,0.0011,ut1
+webzdarma.cz,Yetişkin İçerik,Hosting / Domain,0.983,0.0001,ut1
+webhostingsrbija.rs,Yetişkin İçerik,Hosting / Domain,0.994,0.0001,ut1
+wonderclub.com,Yetişkin İçerik,E-ticaret / Elektronik,0.95,0.0019,ut1
+xtremetop100.com,Yetişkin İçerik,Oyun (Gaming),0.988,0.0002,ut1
+yes24.com,Yetişkin İçerik,E-ticaret / Elektronik,0.988,0.0003,ut1
+yourtango.com,Yetişkin İçerik,Arkadaşlık / Flört,0.988,0.0028,ut1
+gatech.edu,Üniversite / Akademik,Teknoloji Haberleri,0.939,0.0076,llm_search
+fintechistanbul.org,Geliştirici Araçları / API,Teknoloji Haberleri,0.973,0.0008,llm_search
+barokulu.com,Alkol,Online Eğitim,0.961,0.0004,llm_search
+vartur.com,Alkol,Emlak,0.982,0.0002,llm_search
+agirsaglam.com,Beslenme / Diyet,Fitness / Spor Salonu,0.993,0.0002,llm_search
+alifesaglikgrubu.com.tr,Beslenme / Diyet,Sağlık / Tıp,0.994,0.0002,llm_search
+antakyatb.gov.tr,Devlet Kurumları,Yatırım / Borsa,0.984,0.0002,heuristic_tr
+ataturkansiklopedisi.gov.tr,Devlet Kurumları,Kütüphane / Referans,0.987,0.0004,heuristic_tr
+ayasofyacamii.gov.tr,Devlet Kurumları,Din / Maneviyat,0.987,0.0001,heuristic_tr
+beyzbol.gov.tr,Devlet Kurumları,Spor Haberleri,0.989,0.0001,heuristic_tr
+bilardo.gov.tr,Devlet Kurumları,Sivil Toplum / STK,0.942,0.0052,heuristic_tr
+dask.gov.tr,Devlet Kurumları,Bankacılık / Sigorta,0.981,0.0041,heuristic_tr
+defterbeyan.gov.tr,Devlet Kurumları,Muhasebe / Vergi,0.989,0.0008,heuristic_tr
+ditab.gov.tr,Devlet Kurumları,Seyahat / Turizm,0.917,0.0415,heuristic_tr
+einsan.gov.tr,Devlet Kurumları,Kariyer / İş Bulma,0.98,0.0,heuristic_tr
+eximbank.gov.tr,Devlet Kurumları,Bankacılık / Sigorta,0.982,0.0003,heuristic_tr
+gsdf.gov.tr,Devlet Kurumları,Sivil Toplum / STK,0.92,0.0195,heuristic_tr
+hapkidofederasyonu.gov.tr,Devlet Kurumları,Sivil Toplum / STK,0.981,0.0042,heuristic_tr
+yds.net,Dil Öğrenme,Online Eğitim,0.994,0.0013,llm_search
+diniyayinlar.diyanet.gov.tr,Din / Maneviyat,Devlet Kurumları,0.936,0.0179,llm_search
+sayginbeyazesya.com.tr,E-ticaret / Elektronik,Kütüphane / Referans,0.93,0.0005,heuristic_tr
+akademiemlak.com.tr,Emlak,Üniversite / Akademik,0.987,0.0003,heuristic_tr
+emlakop.com.tr,Emlak,Yazılım / Bulut Hizmetleri,0.932,0.0004,heuristic_tr
+emlakta24saat.com.tr,Emlak,Sinema / TV,0.945,0.0007,heuristic_tr
+sporcard.com,Fitness / Spor Salonu,Spor Haberleri,0.98,0.011,llm_search
+akisgazetesi.com.tr,Genel / Yerel Haber,Sağlık / Tıp,0.989,0.0001,heuristic_tr
+gnshosting.com.tr,Hosting / Domain,Reklam / Analitik Ağları,0.993,0.0001,heuristic_tr
+protranslate.net,Kitap / E-kitap,Dil Öğrenme,0.95,0.0041,llm_search
+bitcoinforum.com.tr,Kripto Para,Sosyal Ağ / Topluluk,0.95,0.0011,heuristic_tr
+medyafaresi.com,Magazin / Dedikodu,Genel / Yerel Haber,0.975,0.0003,llm_search
+akinsoft.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.974,0.0007,llm_search
+dia.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.985,0.0004,llm_search
+logomalimusavirplus.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.956,0.0012,heuristic_tr
+orka.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.915,0.0026,llm_search
+uyumsoft.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.982,0.0009,llm_search
+akademigrupotomotiv.com.tr,Otomotiv / İkinci El,Üniversite / Akademik,0.952,0.0012,heuristic_tr
+ozgur-otomotiv.com.tr,Otomotiv / İkinci El,Ekonomi Haberleri,0.944,0.009,heuristic_tr
+senelotomotiv.com.tr,Otomotiv / İkinci El,Emlak,0.992,0.0009,heuristic_tr
+yilteksotomotiv.com.tr,Otomotiv / İkinci El,Kurumsal / Şirket Siteleri,0.976,0.0006,heuristic_tr
+miniyol.com,Podcast,Otomotiv / İkinci El,0.991,0.0001,llm_search
+diyetisyencennetharman.com.tr,Sağlık / Tıp,E-ticaret / Elektronik,0.986,0.0002,heuristic_tr
+gophastanesi.com.tr,Sağlık / Tıp,Üniversite / Akademik,0.992,0.0002,heuristic_tr
+merkezhastanesi.com.tr,Sağlık / Tıp,Hukuk / Avukatlık,0.995,0.0002,heuristic_tr
+shgmozelhasdb.saglik.gov.tr,Sağlık / Tıp,Devlet Kurumları,0.994,0.0002,llm_search
+ceritsigorta.com.tr,Bankacılık / Sigorta,Hosting / Domain,0.985,0.0032,heuristic_tr
+hizmetsigorta.com.tr,Bankacılık / Sigorta,Kitap / E-kitap,0.974,0.0002,heuristic_tr
+kilavuzsigorta.com.tr,Bankacılık / Sigorta,Kütüphane / Referans,0.971,0.001,heuristic_tr
+mihavmarket.com.tr,Silah,E-ticaret / Elektronik,0.95,0.0026,heuristic_tr
+filmsiniflandirma.ktb.gov.tr,Sinema / TV,Devlet Kurumları,0.993,0.0004,llm_search
+cocukpsikolojisidernegi.org.tr,Sivil Toplum / STK,Ebeveynlik / Aile,0.983,0.0045,heuristic_tr
+dinegitimidernegi.org.tr,Sivil Toplum / STK,Din / Maneviyat,0.97,0.0136,heuristic_tr
+saglikcalisanlaridernegi.org.tr,Sivil Toplum / STK,Sosyal Ağ / Topluluk,0.959,0.0009,heuristic_tr
+siviltoplum.com.tr,Sivil Toplum / STK,Sağlık / Tıp,0.989,0.0004,heuristic_tr
+siviltoplum.gov.tr,Sivil Toplum / STK,Devlet Kurumları,0.993,0.0003,llm_search
+teksaglik.org,Sivil Toplum / STK,Sağlık / Tıp,0.932,0.0013,llm_search
+fitnessborsasi.com.tr,Yatırım / Borsa,Fitness / Spor Salonu,0.992,0.0,heuristic_tr
+odeabank.com.tr,Yatırım / Borsa,Bankacılık / Sigorta,0.987,0.0017,llm_search
+sporborsasi.com.tr,Yatırım / Borsa,Spor Haberleri,0.969,0.0002,heuristic_tr
+dijitalajanslar.com,Yazılım / Bulut Hizmetleri,Reklam / Analitik Ağları,0.991,0.0013,llm_search
+tmdb.org,Geliştirici Araçları / API,Sinema / TV,0.92,0.0005,llm_search
+saveur.com,Alkol,Beslenme / Diyet,0.991,0.001,llm_search
+bodyfast.app,Beslenme / Diyet,Fitness / Spor Salonu,0.909,0.0314,llm_search
+rns.com,Din / Maneviyat,Ekonomi Haberleri,0.977,0.0001,llm_search
+investorplace.com,Ekonomi Haberleri,Yatırım / Borsa,0.988,0.0039,llm_search
+glitch.com,Geliştirici Araçları / API,Blog / Kişisel Yayıncılık,0.938,0.0141,llm_search
+stylenanda.com,Giyim / Moda,Güzellik / Kozmetik,0.993,0.0003,llm_search
+hugendubel.de,Kitap / E-kitap,E-ticaret / Elektronik,0.983,0.0022,llm_search
+vip.com,Giyim / Moda,Kupon / İndirim Siteleri,0.938,0.0006,llm_search
+about.com,Kütüphane / Referans,Magazin / Dedikodu,0.987,0.0001,llm_search
+enews.com,Magazin / Dedikodu,Kitap / E-kitap,0.912,0.0026,llm_search
+thesuperficial.com,Magazin / Dedikodu,Mesajlaşma,0.993,0.0003,llm_search
+makemytrip.com,Seyahat / Turizm,Kupon / İndirim Siteleri,0.993,0.0004,llm_search
+radiotimes.com,Sinema / TV,Müzik,0.987,0.0002,llm_search
+newsnow.com,Spor Haberleri,Genel / Yerel Haber,0.951,0.0187,llm_search
+smokemart.com,Tütün,Uyuşturucu,0.992,0.0004,llm_search
+bubble.io,Yazılım / Bulut Hizmetleri,Geliştirici Araçları / API,0.984,0.0014,llm_search
+modacruz.com,Otomotiv / İkinci El,Teknoloji Haberleri,0.987,0.0007,llm_search
+ably.com,Geliştirici Araçları / API,Mesajlaşma,0.992,0.0004,llm_search
+aipldevelopersgurgaon.in,Geliştirici Araçları / API,Emlak,0.953,0.0002,heuristic_tranco
+apiswagger.co.uk,Geliştirici Araçları / API,Proxy / VPN / Anonimleştirici,0.987,0.0004,heuristic_tranco
+caniemail.com,Geliştirici Araçları / API,Webmail / E-posta,0.993,0.0002,llm_search
+kitchenswagger.com,Geliştirici Araçları / API,Beslenme / Diyet,0.953,0.0023,heuristic_tranco
+plaid.com,Geliştirici Araçları / API,Bankacılık / Sigorta,0.986,0.0001,llm_search
+sendbird.com,Geliştirici Araçları / API,Mesajlaşma,0.986,0.0007,llm_search
+sundayswagger.com,Geliştirici Araçları / API,E-ticaret / Elektronik,0.933,0.0001,heuristic_tranco
+swaggermagazine.com,Geliştirici Araçları / API,Magazin / Dedikodu,0.931,0.0004,heuristic_tranco
+swaggerswithattitude.com,Geliştirici Araçları / API,Yetişkin İçerik,0.994,0.0,heuristic_tranco
+adcocktail.com,Alkol,Reklam / Analitik Ağları,0.927,0.0002,heuristic_tranco
+alternativebrewing.com.au,Alkol,E-ticaret / Elektronik,0.979,0.0001,heuristic_tranco
+beer777.com,Alkol,Kumar / Bahis,0.977,0.0005,heuristic_tranco
+beeretracker.ru,Alkol,Phishing,0.956,0.0003,heuristic_tranco
+bira.gen.tr,Alkol,Din / Maneviyat,0.946,0.0013,heuristic_tr
+biradimat.com.tr,Alkol,Kariyer / İş Bulma,0.981,0.0002,heuristic_tr
+birart.com.tr,Alkol,Beslenme / Diyet,0.993,0.0003,heuristic_tr
+biravucmerhamet.org.tr,Alkol,Sivil Toplum / STK,0.971,0.0001,heuristic_tr
+jav.wine,Alkol,Yetişkin İçerik,0.992,0.0004,heuristic_tranco
+nostr.wine,Alkol,Proxy / VPN / Anonimleştirici,0.956,0.0005,heuristic_tranco
+slovak-wines.ch,Alkol,Kumar / Bahis,0.98,0.0005,heuristic_tranco
+trauerhilfe-beer.at,Alkol,Din / Maneviyat,0.971,0.0004,heuristic_tranco
+vodka629.click,Alkol,Kumar / Bahis,0.981,0.0004,heuristic_tranco
+vodka0mfx.com,Alkol,Kumar / Bahis,0.99,0.0003,heuristic_tranco
+vodka42l5.com,Alkol,Kumar / Bahis,0.99,0.0003,heuristic_tranco
+vodka4gij.com,Alkol,Kumar / Bahis,0.99,0.0003,heuristic_tranco
+vodka68i2.com,Alkol,Kumar / Bahis,0.99,0.0003,heuristic_tranco
+vodka8s2v.com,Alkol,Kumar / Bahis,0.99,0.0003,heuristic_tranco
+vodka6h85.com,Alkol,Kumar / Bahis,0.99,0.0003,heuristic_tranco
+hubs.ly,Proxy / VPN / Anonimleştirici,Uyuşturucu,0.989,0.0003,ut1
+ift.tt,Proxy / VPN / Anonimleştirici,Geliştirici Araçları / API,0.969,0.0019,ut1
+j.mp,Proxy / VPN / Anonimleştirici,Phishing,0.953,0.0184,ut1
+tawk.link,Proxy / VPN / Anonimleştirici,Mesajlaşma,0.99,0.0003,ut1
+searchcode.com,Arama Motorları,Geliştirici Araçları / API,0.901,0.0204,llm_search
+semanticscholar.org,Arama Motorları,Kütüphane / Referans,0.956,0.0038,llm_search
+kilimliaskeritepeasm.web.tr,Askeri / Savunma,Devlet Kurumları,0.993,0.0001,heuristic_tr
+smallwarsjournal.com,Askeri / Savunma,Üniversite / Akademik,0.981,0.0002,llm_search
+soldiering.ru,Askeri / Savunma,Kumar / Bahis,0.978,0.0005,heuristic_tranco
+bankam.com.tr,Bankacılık / Sigorta,Ekonomi Haberleri,0.991,0.0007,heuristic_tr
+tirsanfinansman.com.tr,Bankacılık / Sigorta,Ekonomi Haberleri,0.909,0.0219,heuristic_tr
+meilleurduchef.com,Beslenme / Diyet,E-ticaret / Elektronik,0.935,0.0024,ut1
+saraymutfak.com.tr,Beslenme / Diyet,Sağlık / Tıp,0.994,0.0002,heuristic_tr
+shape.com,Beslenme / Diyet,Fitness / Spor Salonu,0.986,0.0003,llm_search
+ajouter.net,Blog / Kişisel Yayıncılık,Uyuşturucu,0.978,0.0009,ut1
+bloglines.com,Blog / Kişisel Yayıncılık,Arama Motorları,0.986,0.0003,ut1
+forumactif.com,Blog / Kişisel Yayıncılık,Sosyal Ağ / Topluluk,0.983,0.0018,ut1
+intensedebate.com,Blog / Kişisel Yayıncılık,Sosyal Ağ / Topluluk,0.944,0.0063,ut1
+jangro.com,Blog / Kişisel Yayıncılık,Oyun (Gaming),0.984,0.0001,ut1
+lbnuke.com,Blog / Kişisel Yayıncılık,Arkadaşlık / Flört,0.989,0.0002,ut1
+randomruminations.net,Blog / Kişisel Yayıncılık,Magazin / Dedikodu,0.91,0.0251,ut1
+seroundtable.com,Blog / Kişisel Yayıncılık,Arama Motorları,0.99,0.0002,ut1
+skyblog.com,Blog / Kişisel Yayıncılık,Müzik,0.991,0.0,ut1
+slaw.ca,Blog / Kişisel Yayıncılık,Hukuk / Avukatlık,0.993,0.0001,ut1
+aiven.io,Yazılım / Bulut Hizmetleri,Geliştirici Araçları / API,0.981,0.0055,llm_search
+bulut.org.tr,Yazılım / Bulut Hizmetleri,Online Eğitim,0.994,0.0,heuristic_tr
+bulutonurplastik.com.tr,Yazılım / Bulut Hizmetleri,Kurumsal / Şirket Siteleri,0.988,0.0011,heuristic_tr
+bulutplastik.com.tr,Yazılım / Bulut Hizmetleri,Kurumsal / Şirket Siteleri,0.989,0.0007,heuristic_tr
+filefactory.com,Video Streaming,Yazılım / Bulut Hizmetleri,0.968,0.002,ut1
+free-webhosts.com,Yazılım / Bulut Hizmetleri,Hosting / Domain,0.992,0.0018,ut1
+guba.com,Kitap / E-kitap,Phishing,0.919,0.0044,ut1
+mipony.net,Yazılım / Bulut Hizmetleri,Korsan İçerik / Warez,0.987,0.0012,ut1
+netu.tv,Yazılım / Bulut Hizmetleri,Video Streaming,0.943,0.0031,ut1
+orgfree.com,Yazılım / Bulut Hizmetleri,Hosting / Domain,0.983,0.0077,ut1
+platform.sh,Yazılım / Bulut Hizmetleri,Geliştirici Araçları / API,0.984,0.0037,llm_search
+premify.com,Yazılım / Bulut Hizmetleri,Hosting / Domain,0.99,0.001,ut1
+rapidmoviez.com,Yazılım / Bulut Hizmetleri,Korsan İçerik / Warez,0.914,0.0173,ut1
+snaggys.com,Yazılım / Bulut Hizmetleri,Yetişkin İçerik,0.995,0.0001,ut1
+trackerx.com.ar,Yazılım / Bulut Hizmetleri,Hosting / Domain,0.991,0.0009,ut1
+zone-videos.net,Yazılım / Bulut Hizmetleri,Oyun (Gaming),0.949,0.0005,ut1
+klisan.com.tr,Dil Öğrenme,Kurumsal / Şirket Siteleri,0.993,0.0006,heuristic_tr
+kartlisan.com.tr,Dil Öğrenme,Devlet Kurumları,0.99,0.0001,heuristic_tr
+linguistlist.org,Dil Öğrenme,Kütüphane / Referans,0.987,0.0023,heuristic_tranco
+polatlisanayiesnafodasi.org.tr,Dil Öğrenme,Devlet Kurumları,0.919,0.0002,heuristic_tr
+bedbible.com,Din / Maneviyat,Yetişkin İçerik,0.935,0.0192,heuristic_tranco
+camiderneklerifederasyonu.org.tr,Din / Maneviyat,Sivil Toplum / STK,0.933,0.0452,heuristic_tr
+camizoglu.com.tr,Din / Maneviyat,Kurumsal / Şirket Siteleri,0.992,0.0001,heuristic_tr
+churchilldowns.com,Din / Maneviyat,Spor Haberleri,0.991,0.0,heuristic_tranco
+koran-jakarta.com,Din / Maneviyat,Genel / Yerel Haber,0.958,0.0011,heuristic_tranco
+kentfaith.com,Din / Maneviyat,E-ticaret / Elektronik,0.964,0.0002,heuristic_tranco
+liman.com.tr,Din / Maneviyat,Yazılım / Bulut Hizmetleri,0.941,0.0008,heuristic_tr
+neue-rosenkreuzer.de,Din / Maneviyat,Hosting / Domain,0.991,0.0001,ut1
+nuriman.com.tr,Din / Maneviyat,Hosting / Domain,0.99,0.0001,heuristic_tr
+soccerbible.com,Din / Maneviyat,Spor Haberleri,0.984,0.0001,heuristic_tranco
+umrek.com.tr,Din / Maneviyat,Devlet Kurumları,0.985,0.0002,heuristic_tr
+atahancicekci.com.tr,E-ticaret / Elektronik,Beslenme / Diyet,0.975,0.0008,heuristic_tr
+caysatisi.com.tr,E-ticaret / Elektronik,Seyahat / Turizm,0.968,0.0017,heuristic_tr
+depodansatis.com.tr,E-ticaret / Elektronik,Otomotiv / İkinci El,0.992,0.0007,heuristic_tr
+gulcicek.com.tr,E-ticaret / Elektronik,Güzellik / Kozmetik,0.99,0.0008,heuristic_tr
+fatihcicek.com.tr,E-ticaret / Elektronik,Din / Maneviyat,0.975,0.0002,heuristic_tr
+hesapsatis.com.tr,E-ticaret / Elektronik,Oyun (Gaming),0.984,0.0006,heuristic_tr
+ilhancicek.com.tr,E-ticaret / Elektronik,Üniversite / Akademik,0.973,0.0001,heuristic_tr
+marketin.com.tr,E-ticaret / Elektronik,Kariyer / İş Bulma,0.972,0.0004,heuristic_tr
+neticaret.com.tr,E-ticaret / Elektronik,Ekonomi Haberleri,0.991,0.0001,heuristic_tr
+storeturkey.com.tr,E-ticaret / Elektronik,Oyun (Gaming),0.979,0.0038,heuristic_tr
+bebekce.gen.tr,Ebeveynlik / Aile,Dil Öğrenme,0.991,0.0003,heuristic_tr
+bebekoyunu.com.tr,Ebeveynlik / Aile,Oyun (Gaming),0.949,0.0179,heuristic_tr
+bebekruhsagligi.org.tr,Ebeveynlik / Aile,Sivil Toplum / STK,0.93,0.0406,heuristic_tr
+bilcocukuniversitesi.com.tr,Ebeveynlik / Aile,Üniversite / Akademik,0.962,0.0077,heuristic_tr
+cocukbakici.com.tr,Ebeveynlik / Aile,Phishing,0.956,0.0001,heuristic_tr
+kiwico.com,Ebeveynlik / Aile,Online Eğitim,0.981,0.0032,llm_search
+rtukcocuk.org.tr,Ebeveynlik / Aile,Oyun (Gaming),0.983,0.0001,heuristic_tr
+arenafinansfaktoring.com.tr,Ekonomi Haberleri,Bankacılık / Sigorta,0.96,0.0161,heuristic_tr
+econombank.ru,Ekonomi Haberleri,Bankacılık / Sigorta,0.929,0.013,heuristic_tranco
+economy.gov.az,Ekonomi Haberleri,Devlet Kurumları,0.992,0.0001,heuristic_tranco
+ekonomikanaliz.com.tr,Ekonomi Haberleri,Muhasebe / Vergi,0.986,0.0008,heuristic_tr
+finansfaktoring.com.tr,Ekonomi Haberleri,Bankacılık / Sigorta,0.984,0.0019,heuristic_tr
+koreaherald.com,Ekonomi Haberleri,Genel / Yerel Haber,0.964,0.0127,llm_search
+mergerfinans.com.tr,Ekonomi Haberleri,Online Eğitim,0.928,0.0004,heuristic_tr
+piyasanat.com.tr,Ekonomi Haberleri,Online Eğitim,0.926,0.001,heuristic_tr
+terlemezdoviz.com.tr,Ekonomi Haberleri,Phishing,0.956,0.0001,heuristic_tr
+baygopelektronik.com.tr,E-ticaret / Elektronik,Sinema / TV,0.972,0.001,heuristic_tr
+caganelektronik.com.tr,E-ticaret / Elektronik,Teknoloji Haberleri,0.992,0.0006,heuristic_tr
+cetinelektronik.com.tr,E-ticaret / Elektronik,Sağlık / Tıp,0.992,0.0002,heuristic_tr
+ekmenelektronik.com.tr,E-ticaret / Elektronik,Kütüphane / Referans,0.945,0.0012,heuristic_tr
+elektronikpara.com.tr,E-ticaret / Elektronik,Ekonomi Haberleri,0.991,0.0001,heuristic_tr
+polarelektronik.com.tr,E-ticaret / Elektronik,Yazılım / Bulut Hizmetleri,0.981,0.0003,heuristic_tr
+addislifestylefitness.co.uk,Fitness / Spor Salonu,Kumar / Bahis,0.992,0.0001,heuristic_tranco
+ankaratekmer.com.tr,Fitness / Spor Salonu,Online Eğitim,0.958,0.0188,heuristic_tr
+ankaratermal.com.tr,Fitness / Spor Salonu,Seyahat / Turizm,0.94,0.0031,heuristic_tr
+fitness-foren.de,Fitness / Spor Salonu,Kumar / Bahis,0.98,0.0002,heuristic_tranco
+karateke.com.tr,Fitness / Spor Salonu,Giyim / Moda,0.994,0.0001,heuristic_tr
+karatekin.com.tr,Fitness / Spor Salonu,Genel / Yerel Haber,0.993,0.0001,heuristic_tr
+kktctaekwondo.org.tr,Fitness / Spor Salonu,Sivil Toplum / STK,0.964,0.0061,heuristic_tr
+language-gym.com,Fitness / Spor Salonu,Dil Öğrenme,0.991,0.0001,heuristic_tranco
+mipilates.com.tr,Fitness / Spor Salonu,Din / Maneviyat,0.987,0.0004,heuristic_tr
+productivefitness.com,Fitness / Spor Salonu,Kumar / Bahis,0.924,0.001,heuristic_tranco
+runkeeper.com,Fitness / Spor Salonu,Spor Haberleri,0.985,0.0028,llm_search
+thefitnessbar.in,Fitness / Spor Salonu,Kumar / Bahis,0.983,0.0002,heuristic_tranco
+wendallsfitness.com,Fitness / Spor Salonu,Yetişkin İçerik,0.992,0.0001,heuristic_tranco
+codingnow.com,Geliştirici Araçları / API,Blog / Kişisel Yayıncılık,0.981,0.0003,heuristic_tranco
+ngrok.com,Geliştirici Araçları / API,Proxy / VPN / Anonimleştirici,0.975,0.0008,llm_search
+opensourcemission.com,Geliştirici Araçları / API,Din / Maneviyat,0.969,0.0005,heuristic_tranco
+verdaccio.org,Geliştirici Araçları / API,Proxy / VPN / Anonimleştirici,0.987,0.0015,llm_search
+sondakika.web.tr,Genel / Yerel Haber,Spor Haberleri,0.964,0.0004,heuristic_tr
+butikcikolata.com.tr,Giyim / Moda,Güzellik / Kozmetik,0.983,0.002,heuristic_tr
+butikgumus.com.tr,Giyim / Moda,E-ticaret / Elektronik,0.963,0.006,heuristic_tr
+butiksosyetik.com.tr,Giyim / Moda,Güzellik / Kozmetik,0.993,0.0004,heuristic_tr
+jdsports.com,Giyim / Moda,E-ticaret / Elektronik,0.911,0.0357,llm_search
+bermodacocukkuaforu.com.tr,Güzellik / Kozmetik,Ebeveynlik / Aile,0.958,0.0078,heuristic_tr
+beautylunch.ru,Güzellik / Kozmetik,Beslenme / Diyet,0.975,0.0011,heuristic_tranco
+rugsofbeauty.com.au,Güzellik / Kozmetik,E-ticaret / Elektronik,0.973,0.0008,heuristic_tranco
+watch4beauty.com,Güzellik / Kozmetik,Yetişkin İçerik,0.992,0.0004,heuristic_tranco
+anadoluverimerkezi.com.tr,Hosting / Domain,Yazılım / Bulut Hizmetleri,0.963,0.0045,heuristic_tr
+b12sites.com,Hosting / Domain,Blog / Kişisel Yayıncılık,0.93,0.0152,ut1
+hocoos.com,Hosting / Domain,Blog / Kişisel Yayıncılık,0.938,0.0224,ut1
+mystrikingly.com,Hosting / Domain,Blog / Kişisel Yayıncılık,0.967,0.0056,ut1
+sunucusepeti.com.tr,Hosting / Domain,Yazılım / Bulut Hizmetleri,0.919,0.0176,heuristic_tr
+zitro.hosting,Hosting / Domain,Teknoloji Haberleri,0.987,0.0005,heuristic_tranco
+akcaoglu.av.tr,Hukuk / Avukatlık,Emlak,0.99,0.0004,heuristic_tr
+barcouncil.org.uk,Hukuk / Avukatlık,Spor Haberleri,0.991,0.0001,llm_search
+altsokariyer.org.tr,Kariyer / İş Bulma,Devlet Kurumları,0.989,0.0,heuristic_tr
+banime.com,Kitap / E-kitap,Geliştirici Araçları / API,0.984,0.0001,ut1
+bibliotecahentai.net,Kitap / E-kitap,Yazılım / Bulut Hizmetleri,0.963,0.0002,ut1
+bloghost.cl,Kitap / E-kitap,Blog / Kişisel Yayıncılık,0.932,0.0107,ut1
+blurb.com,Kitap / E-kitap,E-ticaret / Elektronik,0.959,0.0013,llm_search
+cartooniverse.co.uk,Kitap / E-kitap,Kumar / Bahis,0.989,0.0002,ut1
+infostore.org,Kitap / E-kitap,Webmail / E-posta,0.993,0.0,ut1
+lamangaspain.com,Kitap / E-kitap,Kumar / Bahis,0.989,0.0002,ut1
+leforo.com,Kitap / E-kitap,Sosyal Ağ / Topluluk,0.929,0.0008,ut1
+lotienetodo.com.ar,Kitap / E-kitap,Ekonomi Haberleri,0.968,0.0004,ut1
+mektepyayinlari.com.tr,Kitap / E-kitap,Din / Maneviyat,0.97,0.0017,heuristic_tr
+mutluyayincilik.com.tr,Kitap / E-kitap,Din / Maneviyat,0.978,0.0017,heuristic_tr
+onepiecescan.com,Kitap / E-kitap,Kumar / Bahis,0.972,0.0005,ut1
+pandopuntokualda.com,Kitap / E-kitap,Yazılım / Bulut Hizmetleri,0.963,0.0002,ut1
+scansmangas.xyz,Kitap / E-kitap,Kariyer / İş Bulma,0.928,0.0014,ut1
+spike.com,Kitap / E-kitap,Video Streaming,0.978,0.0001,ut1
+ucuzucakbiletial.com.tr,Kupon / İndirim Siteleri,Seyahat / Turizm,0.986,0.0011,heuristic_tr
+tourismvoucher.com,Kupon / İndirim Siteleri,Seyahat / Turizm,0.988,0.0003,heuristic_tranco
+akayplastik.com.tr,Kurumsal / Şirket Siteleri,Ebeveynlik / Aile,0.991,0.0001,heuristic_tr
+electrolux.com,Kurumsal / Şirket Siteleri,E-ticaret / Elektronik,0.962,0.0012,llm_search
+kia.com,Kurumsal / Şirket Siteleri,Otomotiv / İkinci El,0.975,0.0019,llm_search
+academia-library.ru,Kütüphane / Referans,Kumar / Bahis,0.973,0.0002,heuristic_tranco
+posco.com,Kurumsal / Şirket Siteleri,Askeri / Savunma,0.992,0.0002,llm_search
+annerehberi.com.tr,Kütüphane / Referans,Ebeveynlik / Aile,0.992,0.0002,heuristic_tr
+avtub.wiki,Kütüphane / Referans,Yetişkin İçerik,0.993,0.0001,heuristic_tranco
+auntymaza.wiki,Kütüphane / Referans,Yetişkin İçerik,0.994,0.0001,heuristic_tranco
+av-wiki.net,Kütüphane / Referans,Yetişkin İçerik,0.906,0.0002,heuristic_tranco
+biography.com,Kütüphane / Referans,Magazin / Dedikodu,0.981,0.0004,llm_search
+dugunrehberi.com.tr,Kütüphane / Referans,Arkadaşlık / Flört,0.979,0.0003,heuristic_tr
+filepress.wiki,Kütüphane / Referans,Yazılım / Bulut Hizmetleri,0.965,0.0009,heuristic_tranco
+iaflibrary.org.il,Kütüphane / Referans,Askeri / Savunma,0.979,0.0003,heuristic_tranco
+kastamonurehberi.gen.tr,Kütüphane / Referans,Reklam / Analitik Ağları,0.992,0.0,heuristic_tr
+libraryfacts.com,Kütüphane / Referans,Reklam / Analitik Ağları,0.975,0.0001,heuristic_tranco
+oxforddictionaries.com,Kütüphane / Referans,Dil Öğrenme,0.95,0.0253,heuristic_tranco
+teknokilavuz.com.tr,Kütüphane / Referans,Teknoloji Haberleri,0.982,0.0001,heuristic_tr
+wikibingo.co.uk,Kütüphane / Referans,Kumar / Bahis,0.988,0.0002,heuristic_tranco
+dramabeans.com,Magazin / Dedikodu,Sinema / TV,0.984,0.0011,llm_search
+jakeldaily.com,Magazin / Dedikodu,Din / Maneviyat,0.984,0.0003,ut1
+jetsetbar.com,Magazin / Dedikodu,Kumar / Bahis,0.904,0.0145,ut1
+lincolnstars.com,Magazin / Dedikodu,Spor Haberleri,0.993,0.0001,ut1
+medimagazin.com.tr,Magazin / Dedikodu,Sağlık / Tıp,0.963,0.0003,heuristic_tr
+peoples.com,Magazin / Dedikodu,Bankacılık / Sigorta,0.983,0.0004,ut1
+scientology.cc,Magazin / Dedikodu,Din / Maneviyat,0.919,0.0272,ut1
+shootingpeople.org,Magazin / Dedikodu,Sosyal Ağ / Topluluk,0.932,0.001,ut1
+trip-avenue.com,Magazin / Dedikodu,Arkadaşlık / Flört,0.991,0.0007,ut1
+diychatroom.com,Mesajlaşma,Sosyal Ağ / Topluluk,0.977,0.0008,heuristic_tranco
+flashpoint.chat,Mesajlaşma,Arkadaşlık / Flört,0.923,0.0336,heuristic_tranco
+live-sex.chat,Mesajlaşma,Yetişkin İçerik,0.975,0.0119,heuristic_tranco
+mozillamessaging.com,Mesajlaşma,Webmail / E-posta,0.987,0.0008,heuristic_tranco
+cetineryurukymm.com.tr,Muhasebe / Vergi,Devlet Kurumları,0.977,0.0119,heuristic_tr
+kapsamdenetim.com.tr,Muhasebe / Vergi,Teknoloji Haberleri,0.988,0.0001,heuristic_tr
+logobordroplus.com.tr,Muhasebe / Vergi,Yazılım / Bulut Hizmetleri,0.956,0.0012,heuristic_tr
+sonmezmusavirlik.com.tr,Muhasebe / Vergi,Yatırım / Borsa,0.983,0.0014,heuristic_tr
+cuisineetvinsdefrance.com,Müzik,Alkol,0.923,0.007,ut1
+laz92.com,Müzik,Video Streaming,0.936,0.0358,ut1
+radiocafeviola.net,Müzik,Kumar / Bahis,0.977,0.0002,ut1
+solouvor.net,Müzik,Oyun (Gaming),0.902,0.0007,ut1
+twowayradioonline.com,Müzik,E-ticaret / Elektronik,0.978,0.0004,ut1
+ultimedia.com,Müzik,Video Streaming,0.942,0.001,ut1
+dkdegitimi.com.tr,Online Eğitim,Üniversite / Akademik,0.987,0.0051,heuristic_tr
+isabetegitimkurumlari.com.tr,Online Eğitim,Kitap / E-kitap,0.984,0.0003,heuristic_tr
+kurumsalingilizceegitimi.com.tr,Online Eğitim,Dil Öğrenme,0.987,0.0049,heuristic_tr
+tekstildershanesi.com.tr,Online Eğitim,Giyim / Moda,0.99,0.0004,heuristic_tr
+athleticlifesportsclub.com.tr,Oyun (Gaming),Spor Haberleri,0.972,0.0008,heuristic_tr
+bornovabelediyespor.org.tr,Oyun (Gaming),Sosyal Ağ / Topluluk,0.941,0.009,heuristic_tr
+caykurrizespor.org.tr,Oyun (Gaming),Spor Haberleri,0.934,0.0067,heuristic_tr
+cocukoyuncagi.com.tr,Oyun (Gaming),Ebeveynlik / Aile,0.99,0.0005,heuristic_tr
+epinox.com.tr,Oyun (Gaming),E-ticaret / Elektronik,0.938,0.0013,heuristic_tr
+koyuncubakliyat.com.tr,Oyun (Gaming),Beslenme / Diyet,0.948,0.0003,heuristic_tr
+koyuncunakliyat.com.tr,Oyun (Gaming),Kurumsal / Şirket Siteleri,0.99,0.0001,heuristic_tr
+kucukcekmecespor.com.tr,Oyun (Gaming),Spor Haberleri,0.904,0.0086,heuristic_tr
+koyuncusavunma.com.tr,Oyun (Gaming),Askeri / Savunma,0.991,0.0001,heuristic_tr
+oyunculukegitimi.com.tr,Oyun (Gaming),Sinema / TV,0.96,0.0064,heuristic_tr
+oyunculukkursu.com.tr,Oyun (Gaming),Sinema / TV,0.93,0.0135,heuristic_tr
+resport.com.tr,Oyun (Gaming),Spor Haberleri,0.982,0.0017,heuristic_tr
+umraniyespor.com.tr,Oyun (Gaming),Sosyal Ağ / Topluluk,0.959,0.0065,heuristic_tr
+acikradyo.com.tr,Podcast,Müzik,0.988,0.0006,llm_search
+aqar.fm,Podcast,Emlak,0.966,0.0003,heuristic_tranco
+bakkiebakkiedepodcast.nl,Podcast,Kumar / Bahis,0.985,0.0,heuristic_tranco
+clare.fm,Podcast,Müzik,0.954,0.005,heuristic_tranco
+conversationsthatmatterpodcast.com,Podcast,Kariyer / İş Bulma,0.911,0.0003,heuristic_tranco
+diffuser.fm,Podcast,Müzik,0.954,0.0029,heuristic_tranco
+kboo.fm,Podcast,Sosyal Ağ / Topluluk,0.956,0.0045,heuristic_tranco
+mexc.fm,Podcast,Kripto Para,0.927,0.0003,heuristic_tranco
+poczta.fm,Podcast,Webmail / E-posta,0.992,0.0,heuristic_tranco
+podcastfrancaisfacile.com,Podcast,Dil Öğrenme,0.991,0.0001,heuristic_tranco
+rci.fm,Podcast,Müzik,0.969,0.0161,heuristic_tranco
+sakura.fm,Podcast,Mesajlaşma,0.964,0.0003,heuristic_tranco
+streamon.fm,Podcast,Müzik,0.928,0.0051,heuristic_tranco
+tupi.fm,Podcast,Müzik,0.958,0.0044,heuristic_tranco
+ajanskuzey.com.tr,Reklam / Analitik Ağları,Webmail / E-posta,0.989,0.0006,heuristic_tr
+artreklamcilik.com.tr,Reklam / Analitik Ağları,Yatırım / Borsa,0.931,0.0005,heuristic_tr
+konutarsaajansi.com.tr,Reklam / Analitik Ağları,Emlak,0.944,0.0015,heuristic_tr
+rventmedikal.com.tr,Sağlık / Tıp,Teknoloji Haberleri,0.989,0.0001,heuristic_tr
+cicekpansiyon.com.tr,Seyahat / Turizm,E-ticaret / Elektronik,0.977,0.0001,heuristic_tr
+dunyaturizm.com.tr,Seyahat / Turizm,E-ticaret / Elektronik,0.979,0.0002,heuristic_tr
+hizmetturizm.com.tr,Seyahat / Turizm,Kitap / E-kitap,0.984,0.0001,heuristic_tr
+ammonnews.net,Silah,Genel / Yerel Haber,0.981,0.0001,heuristic_tranco
+ammotors.in,Silah,Otomotiv / İkinci El,0.988,0.0007,heuristic_tranco
+armes-occasion.fr,Silah,Askeri / Savunma,0.992,0.0009,ut1
+fatihbicakci.com.tr,Silah,Arkadaşlık / Flört,0.987,0.0002,heuristic_tr
+fisek.org.tr,Silah,Sivil Toplum / STK,0.991,0.0006,heuristic_tr
+kolaytatlitarifleri.com,Silah,Beslenme / Diyet,0.992,0.0001,heuristic_tranco
+nikonsportoptics.com,Silah,E-ticaret / Elektronik,0.979,0.0005,llm_search
+3p.tv.tr,Sinema / TV,Reklam / Analitik Ağları,0.913,0.0075,heuristic_tr
+asker.tv.tr,Sinema / TV,Askeri / Savunma,0.992,0.0,heuristic_tr
+avent.tv.tr,Sinema / TV,Kurumsal / Şirket Siteleri,0.907,0.0011,heuristic_tr
+ercan.tv.tr,Sinema / TV,Reklam / Analitik Ağları,0.993,0.0002,heuristic_tr
+firmarehberi.tv.tr,Sinema / TV,Kütüphane / Referans,0.932,0.0017,heuristic_tr
+gns.tv.tr,Sinema / TV,Reklam / Analitik Ağları,0.993,0.0002,heuristic_tr
+gunes.tv.tr,Sinema / TV,Reklam / Analitik Ağları,0.992,0.0002,heuristic_tr
+medicinemanonline.com,Sinema / TV,Sosyal Ağ / Topluluk,0.984,0.0001,heuristic_tranco
+movieslane.com,Sinema / TV,Yetişkin İçerik,0.992,0.0005,heuristic_tranco
+odnoklassniki-film.ru,Sinema / TV,Yetişkin İçerik,0.972,0.0002,heuristic_tranco
+primacinema.com,Sinema / TV,Kumar / Bahis,0.989,0.0001,heuristic_tranco
+pancolle-movie.com,Sinema / TV,Yetişkin İçerik,0.979,0.0019,heuristic_tranco
+sendika.tv.tr,Sinema / TV,Devlet Kurumları,0.994,0.0003,heuristic_tr
+telecinemaly.shop,Sinema / TV,Arkadaşlık / Flört,0.993,0.0001,heuristic_tranco
+xvideos-amateur-movie.com,Sinema / TV,Yetişkin İçerik,0.992,0.0005,heuristic_tranco
+coskunozegitimvakfi.com.tr,Sivil Toplum / STK,Bankacılık / Sigorta,0.994,0.0001,heuristic_tr
+coskunozegitimvakfi.org.tr,Sivil Toplum / STK,Bankacılık / Sigorta,0.994,0.0001,heuristic_tr
+hazretiaysevakfi.org.tr,Sivil Toplum / STK,Din / Maneviyat,0.986,0.0013,heuristic_tr
+muceddidvakfi.org.tr,Sivil Toplum / STK,Din / Maneviyat,0.985,0.0023,heuristic_tr
+hoopshype.com,Spor Haberleri,Magazin / Dedikodu,0.993,0.0001,llm_search
+muscleandfitness.com,Spor Haberleri,Fitness / Spor Salonu,0.988,0.0042,ut1
+sambafoot.com,Spor Haberleri,Kumar / Bahis,0.965,0.0022,ut1
+sporelcileri.org.tr,Spor Haberleri,Sivil Toplum / STK,0.931,0.0101,heuristic_tr
+sportmt2.com.tr,Spor Haberleri,Oyun (Gaming),0.976,0.0041,heuristic_tr
+voleybol.gen.tr,Spor Haberleri,Online Eğitim,0.982,0.0043,heuristic_tr
+asistanteknoloji.com.tr,Teknoloji Haberleri,Hukuk / Avukatlık,0.964,0.0005,heuristic_tr
+gayretteknoloji.com.tr,Teknoloji Haberleri,Emlak,0.981,0.0002,heuristic_tr
+gnsteknoloji.com.tr,Teknoloji Haberleri,Reklam / Analitik Ağları,0.993,0.0002,heuristic_tr
+m5teknoloji.com.tr,Teknoloji Haberleri,Yazılım / Bulut Hizmetleri,0.975,0.0023,heuristic_tr
+2ez.community,Sosyal Ağ / Topluluk,Kumar / Bahis,0.978,0.0002,heuristic_tranco
+betting-forum.com,Sosyal Ağ / Topluluk,Kumar / Bahis,0.917,0.0034,heuristic_tranco
+forumjournal.org,Sosyal Ağ / Topluluk,Kumar / Bahis,0.978,0.0002,heuristic_tranco
+forumreelz.com,Sosyal Ağ / Topluluk,Sinema / TV,0.904,0.0131,heuristic_tranco
+fransizcasozluk.gen.tr,Sosyal Ağ / Topluluk,Kütüphane / Referans,0.99,0.0002,heuristic_tr
+koha-community.org,Sosyal Ağ / Topluluk,Kütüphane / Referans,0.989,0.0002,heuristic_tranco
+kulup.com.tr,Sosyal Ağ / Topluluk,Geliştirici Araçları / API,0.98,0.0002,heuristic_tr
+maxicep.com,Sosyal Ağ / Topluluk,Teknoloji Haberleri,0.975,0.0014,llm_search
+peoriacommunityagainstviolence.org,Sosyal Ağ / Topluluk,Oyun (Gaming),0.963,0.0014,heuristic_tranco
+scs.community,Sosyal Ağ / Topluluk,Yazılım / Bulut Hizmetleri,0.985,0.0006,heuristic_tranco
+xnxxxxxxxxarab.forum,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.982,0.0006,heuristic_tranco
+casinovapelata.fi,Tütün,Kumar / Bahis,0.989,0.0001,heuristic_tranco
+famososnusvip.com,Tütün,Yetişkin İçerik,0.992,0.0001,heuristic_tranco
+conservapedia.com,Tütün,Nefret Söylemi,0.953,0.0017,heuristic_tranco
+evape.kr,Tütün,E-ticaret / Elektronik,0.929,0.0055,heuristic_tranco
+headcandysmokeshop.com,Tütün,Uyuşturucu,0.984,0.0047,heuristic_tranco
+mehmetcopuroglu.com.tr,Tütün,Emlak,0.99,0.0001,heuristic_tr
+mozeshisha.de,Tütün,E-ticaret / Elektronik,0.96,0.0014,heuristic_tranco
+novapet.cl,Tütün,E-ticaret / Elektronik,0.954,0.0004,heuristic_tranco
+osfamososnus.com,Tütün,Yetişkin İçerik,0.992,0.0001,heuristic_tranco
+snusbase.com,Tütün,Arama Motorları,0.988,0.0001,heuristic_tranco
+transnusa.co.id,Tütün,Seyahat / Turizm,0.972,0.0004,heuristic_tranco
+volumesfamososnus.com,Tütün,Yetişkin İçerik,0.994,0.0001,heuristic_tranco
+bigo.sg,Video Streaming,Teknoloji Haberleri,0.988,0.0001,ut1
+comingsoon.it,Video Streaming,Sinema / TV,0.984,0.006,ut1
+creacast.com,Video Streaming,Müzik,0.991,0.002,ut1
+eminem.com,Video Streaming,Magazin / Dedikodu,0.987,0.0009,ut1
+filmweb.pl,Video Streaming,Sinema / TV,0.924,0.0281,ut1
+heavy.com,Video Streaming,Spor Haberleri,0.988,0.0002,ut1
+hoichoi.tv,Video Streaming,Sinema / TV,0.985,0.0022,llm_search
+karafun.com,Video Streaming,Müzik,0.955,0.0238,ut1
+mibbit.com,Video Streaming,Mesajlaşma,0.992,0.0001,ut1
+musicdiffusion.com,Video Streaming,Müzik,0.939,0.0397,ut1
+mymovies.it,Video Streaming,Sinema / TV,0.986,0.0035,ut1
+podcast.de,Video Streaming,Podcast,0.987,0.0048,ut1
+radioguide.fm,Video Streaming,Podcast,0.93,0.0111,ut1
+radiopopolare.it,Video Streaming,Müzik,0.983,0.0049,ut1
+ooyala.com,Video Streaming,Reklam / Analitik Ağları,0.907,0.0029,ut1
+starwars.com,Video Streaming,Sinema / TV,0.936,0.0231,ut1
+vidazoo.com,Video Streaming,Reklam / Analitik Ağları,0.953,0.0181,ut1
+ww.com,Video Streaming,Beslenme / Diyet,0.984,0.0002,ut1
+kinstamailservice.com,Webmail / E-posta,Hosting / Domain,0.991,0.001,heuristic_tranco
+mailboxapp.com,Webmail / E-posta,Yazılım / Bulut Hizmetleri,0.911,0.0058,heuristic_tranco
+abcfinancial.com,Yatırım / Borsa,Fitness / Spor Salonu,0.993,0.0,ut1
+amtrustfinancial.com,Yatırım / Borsa,Bankacılık / Sigorta,0.984,0.0055,ut1
+anb.com.sa,Yatırım / Borsa,Bankacılık / Sigorta,0.989,0.0018,ut1
+bursayatirim.com.tr,Yatırım / Borsa,Teknoloji Haberleri,0.99,0.0001,heuristic_tr
+ccbfinancial.com,Yatırım / Borsa,Bankacılık / Sigorta,0.983,0.0045,ut1
+freakymoney.com,Yatırım / Borsa,Yetişkin İçerik,0.957,0.0011,ut1
+kapitalyatirimholding.com.tr,Yatırım / Borsa,Kurumsal / Şirket Siteleri,0.988,0.0007,heuristic_tr
+kokleryatirimholding.com.tr,Yatırım / Borsa,Kurumsal / Şirket Siteleri,0.984,0.0005,heuristic_tr
+thefinancialist.com,Yatırım / Borsa,Bankacılık / Sigorta,0.971,0.0126,ut1
+trulyfinancial.com,Yatırım / Borsa,Bankacılık / Sigorta,0.949,0.0277,ut1
+bemakotomasyon.com.tr,Yazılım / Bulut Hizmetleri,Teknoloji Haberleri,0.915,0.0333,heuristic_tr
+bilisimteknoloji.com.tr,Yazılım / Bulut Hizmetleri,Kurumsal / Şirket Siteleri,0.976,0.001,heuristic_tr
+essentiel-antwerp.com.tr,Yazılım / Bulut Hizmetleri,E-ticaret / Elektronik,0.924,0.0003,heuristic_tr
+yazilim.com.tr,Yazılım / Bulut Hizmetleri,E-ticaret / Elektronik,0.958,0.0002,heuristic_tr
+hongkongpost.hk,Genel / Yerel Haber,Bankacılık / Sigorta,0.915,0.0019,heuristic_tranco
+istanbulajans.com.tr,Genel / Yerel Haber,Reklam / Analitik Ağları,0.992,0.0001,heuristic_tr
+istanbulkenthaber.com.tr,Genel / Yerel Haber,Kumar / Bahis,0.958,0.0002,heuristic_tr
+ordubasin.com.tr,Genel / Yerel Haber,Kitap / E-kitap,0.912,0.0015,heuristic_tr
+tokyolivegirls.com,Genel / Yerel Haber,Yetişkin İçerik,0.918,0.0006,heuristic_tranco
+adaenstitu.com.tr,Üniversite / Akademik,Online Eğitim,0.906,0.0173,heuristic_tr
+msu.edu.tr,Üniversite / Akademik,Askeri / Savunma,0.979,0.0029,heuristic_tr
+turtep.edu.tr,Üniversite / Akademik,Dil Öğrenme,0.99,0.001,heuristic_tr
+avito.ma,Otomotiv / İkinci El,Arkadaşlık / Flört,0.975,0.0001,llm_search
+declassifieduk.org,Otomotiv / İkinci El,Askeri / Savunma,0.901,0.0013,heuristic_tranco
+sahibindensatilikarsa.com.tr,Otomotiv / İkinci El,Emlak,0.986,0.0017,heuristic_tr
+tf2classified.com,Otomotiv / İkinci El,Oyun (Gaming),0.971,0.0002,heuristic_tranco
+traderjacksfleamarket.net,Otomotiv / İkinci El,Yetişkin İçerik,0.91,0.002,heuristic_tranco
+islandtoislandbrewery.com,Alkol,Kumar / Bahis,0.984,0.0003,heuristic_tranco
+anonymous-post.mobi,Proxy / VPN / Anonimleştirici,Ekonomi Haberleri,0.976,0.0001,heuristic_tranco
+tapestrybrewery.com,Alkol,Kumar / Bahis,0.987,0.0003,heuristic_tranco
+guerrillamail.com,Proxy / VPN / Anonimleştirici,Webmail / E-posta,0.992,0.0016,llm_search
+incognitoplay.app,Proxy / VPN / Anonimleştirici,Yetişkin İçerik,0.994,0.0001,heuristic_tranco
+marijuana-anonymous.org,Proxy / VPN / Anonimleştirici,Uyuşturucu,0.994,0.0002,heuristic_tranco
+tempail.com,Proxy / VPN / Anonimleştirici,Webmail / E-posta,0.992,0.001,llm_search
+mytemp.email,Proxy / VPN / Anonimleştirici,Webmail / E-posta,0.988,0.0016,llm_search
+creditunion-financial.com,Bankacılık / Sigorta,Phishing,0.982,0.0002,heuristic_tranco
+blogtechblog.uk,Blog / Kişisel Yayıncılık,Teknoloji Haberleri,0.986,0.0004,heuristic_tranco
+dailydailyblog.uk,Blog / Kişisel Yayıncılık,Genel / Yerel Haber,0.945,0.0003,heuristic_tranco
+digitalmomblog.com,Blog / Kişisel Yayıncılık,Ebeveynlik / Aile,0.922,0.0353,heuristic_tranco
+updatedailyblog.uk,Blog / Kişisel Yayıncılık,Genel / Yerel Haber,0.944,0.0002,heuristic_tranco
+sportsbusinessdaily.com,Ekonomi Haberleri,Spor Haberleri,0.989,0.0008,heuristic_tranco
+contractortrainingcenter.com,Fitness / Spor Salonu,Online Eğitim,0.99,0.0008,heuristic_tranco
+agro-code.ru,Geliştirici Araçları / API,Kumar / Bahis,0.973,0.0003,heuristic_tranco
+aromacode.ru,Geliştirici Araçları / API,Güzellik / Kozmetik,0.984,0.0001,heuristic_tranco
+cardboardprogrammer.com,Geliştirici Araçları / API,Blog / Kişisel Yayıncılık,0.957,0.0008,heuristic_tranco
+coderas.de,Geliştirici Araçları / API,Hosting / Domain,0.967,0.0002,heuristic_tranco
+codere-it.com,Geliştirici Araçları / API,Kumar / Bahis,0.954,0.0003,heuristic_tranco
+coderspace.io,Geliştirici Araçları / API,Kariyer / İş Bulma,0.974,0.0005,heuristic_tranco
+news-decoder.com,Geliştirici Araçları / API,Genel / Yerel Haber,0.928,0.0006,heuristic_tranco
+nowcoder.com,Geliştirici Araçları / API,Kariyer / İş Bulma,0.976,0.0002,heuristic_tranco
+nowcoder.net,Geliştirici Araçları / API,Kariyer / İş Bulma,0.962,0.0002,heuristic_tranco
+trackcode.ru,Geliştirici Araçları / API,E-ticaret / Elektronik,0.91,0.0002,heuristic_tranco
+zencoder.com,Geliştirici Araçları / API,Video Streaming,0.937,0.0003,heuristic_tranco
+basketball-world.news,Genel / Yerel Haber,Spor Haberleri,0.994,0.0002,heuristic_tranco
+blogworldnews.co.uk,Genel / Yerel Haber,Blog / Kişisel Yayıncılık,0.956,0.0006,heuristic_tranco
+casinonewsdesk.co.uk,Genel / Yerel Haber,Kumar / Bahis,0.98,0.0007,heuristic_tranco
+casinonewsdesk.us,Genel / Yerel Haber,Kumar / Bahis,0.985,0.0005,heuristic_tranco
+casinonewsroom.co.uk,Genel / Yerel Haber,Kumar / Bahis,0.965,0.0014,heuristic_tranco
+casinoworldnews.co.uk,Genel / Yerel Haber,Kumar / Bahis,0.975,0.0009,heuristic_tranco
+9breakingnews.com,Genel / Yerel Haber,Kariyer / İş Bulma,0.962,0.0001,heuristic_tranco
+eishockey-world.news,Genel / Yerel Haber,Spor Haberleri,0.995,0.0002,heuristic_tranco
+football-world.news,Genel / Yerel Haber,Spor Haberleri,0.994,0.0004,heuristic_tranco
+handball-world.news,Genel / Yerel Haber,Spor Haberleri,0.995,0.0002,heuristic_tranco
+mormonnewsroom.org,Genel / Yerel Haber,Din / Maneviyat,0.982,0.0005,heuristic_tranco
+openworldnews.net,Genel / Yerel Haber,Oyun (Gaming),0.986,0.0002,heuristic_tranco
+worldnewsera.com,Genel / Yerel Haber,Kumar / Bahis,0.941,0.0007,heuristic_tranco
+golfapparelshop.com,Giyim / Moda,E-ticaret / Elektronik,0.917,0.0045,heuristic_tranco
+worldnewsdna.com,Genel / Yerel Haber,Magazin / Dedikodu,0.981,0.0017,heuristic_tranco
+worldnewsdailyreport.com,Genel / Yerel Haber,Askeri / Savunma,0.992,0.0001,heuristic_tranco
+beautysalonnikay.nl,Güzellik / Kozmetik,Kumar / Bahis,0.985,0.0002,heuristic_tranco
+axiswebhosting.com,Hosting / Domain,Geliştirici Araçları / API,0.979,0.0002,heuristic_tranco
+christianwebhost.com,Hosting / Domain,Din / Maneviyat,0.981,0.0006,heuristic_tranco
+hashtagwebhost.com,Hosting / Domain,Yatırım / Borsa,0.913,0.0029,heuristic_tranco
+kenyawebhost.com,Hosting / Domain,Kurumsal / Şirket Siteleri,0.942,0.0022,heuristic_tranco
+montaukwebhosting.com,Hosting / Domain,Giyim / Moda,0.96,0.0004,heuristic_tranco
+mywebhosting.in,Hosting / Domain,Webmail / E-posta,0.992,0.0007,heuristic_tranco
+oceancloudhosts.com,Hosting / Domain,Reklam / Analitik Ağları,0.976,0.001,heuristic_tranco
+softwebhosting.net,Hosting / Domain,Tütün,0.977,0.0002,heuristic_tranco
+vps.hosting,Hosting / Domain,Yazılım / Bulut Hizmetleri,0.958,0.0026,heuristic_tranco
+webhost1.vip,Hosting / Domain,Arkadaşlık / Flört,0.984,0.0,heuristic_tranco
+xcloud.host,Hosting / Domain,Yazılım / Bulut Hizmetleri,0.953,0.0138,heuristic_tranco
+bookclub.ua,Kitap / E-kitap,E-ticaret / Elektronik,0.982,0.0039,heuristic_tranco
+freereadinglist.com,Kitap / E-kitap,Sosyal Ağ / Topluluk,0.921,0.0019,heuristic_tranco
+pdfnotebookclub.live,Kitap / E-kitap,Yazılım / Bulut Hizmetleri,0.934,0.0002,heuristic_tranco
+betterrepack.com,Korsan İçerik / Warez,Oyun (Gaming),0.977,0.0009,heuristic_tranco
+crack.be,Korsan İçerik / Warez,E-ticaret / Elektronik,0.961,0.0002,heuristic_tranco
+crackbets.net,Korsan İçerik / Warez,Kumar / Bahis,0.975,0.0004,heuristic_tranco
+crackingthecryptic.com,Korsan İçerik / Warez,Oyun (Gaming),0.924,0.0022,heuristic_tranco
+dodi-repacks.download,Korsan İçerik / Warez,Oyun (Gaming),0.938,0.0035,heuristic_tranco
+elitetorrent.com,Korsan İçerik / Warez,Sinema / TV,0.967,0.002,heuristic_tranco
+game-repack.site,Korsan İçerik / Warez,Oyun (Gaming),0.991,0.0003,heuristic_tranco
+gamesleech.com,Korsan İçerik / Warez,Oyun (Gaming),0.992,0.0003,heuristic_tranco
+fitgirlrepacks.org,Korsan İçerik / Warez,Oyun (Gaming),0.961,0.0013,heuristic_tranco
+fullofwarez.biz,Korsan İçerik / Warez,Yetişkin İçerik,0.991,0.0001,heuristic_tranco
+hardwarezone.com.sg,Korsan İçerik / Warez,Teknoloji Haberleri,0.977,0.0001,heuristic_tranco
+healthcarepackaging.com,Korsan İçerik / Warez,Kurumsal / Şirket Siteleri,0.967,0.0002,heuristic_tranco
+incgrepacks.com,Korsan İçerik / Warez,Yetişkin İçerik,0.994,0.0001,heuristic_tranco
+nulledbb.com,Korsan İçerik / Warez,Sosyal Ağ / Topluluk,0.949,0.0011,heuristic_tranco
+nulledfrm.com,Korsan İçerik / Warez,Sosyal Ağ / Topluluk,0.986,0.0002,heuristic_tranco
+nulledscripts.net,Korsan İçerik / Warez,Geliştirici Araçları / API,0.985,0.0001,heuristic_tranco
+nulledvault.com,Korsan İçerik / Warez,Oyun (Gaming),0.928,0.0017,heuristic_tranco
+pinaygirl-repacks.site,Korsan İçerik / Warez,Yetişkin İçerik,0.987,0.0004,heuristic_tranco
+piratebayproxy.info,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.99,0.0006,heuristic_tranco
+piratebayproxy.net,Korsan İçerik / Warez,Proxy / VPN / Anonimleştirici,0.99,0.0005,heuristic_tranco
+rapidleechservers.net,Korsan İçerik / Warez,Yazılım / Bulut Hizmetleri,0.971,0.0036,heuristic_tranco
+repack-games.com,Korsan İçerik / Warez,Oyun (Gaming),0.99,0.0005,heuristic_tranco
+steam-repacks.net,Korsan İçerik / Warez,Oyun (Gaming),0.989,0.0006,heuristic_tranco
+ssbcrack.com,Korsan İçerik / Warez,Askeri / Savunma,0.993,0.0,heuristic_tranco
+texture-packs.com,Korsan İçerik / Warez,Oyun (Gaming),0.989,0.0007,heuristic_tranco
+repacklab.com,Korsan İçerik / Warez,Oyun (Gaming),0.991,0.0004,heuristic_tranco
+torrent-downloads.to,Korsan İçerik / Warez,Kumar / Bahis,0.991,0.0001,heuristic_tranco
+warez.ge,Korsan İçerik / Warez,Sosyal Ağ / Topluluk,0.971,0.0007,heuristic_tranco
+artsavingsclub.co.za,Kupon / İndirim Siteleri,E-ticaret / Elektronik,0.973,0.0005,heuristic_tranco
+theconglomerate.org,Kurumsal / Şirket Siteleri,Kumar / Bahis,0.989,0.0001,heuristic_tranco
+factba.se,Kütüphane / Referans,Ekonomi Haberleri,0.965,0.0009,heuristic_tranco
+cccelearningtrain.com,Online Eğitim,Ebeveynlik / Aile,0.992,0.0009,heuristic_tranco
+echineselearning.com,Online Eğitim,Dil Öğrenme,0.977,0.0098,heuristic_tranco
+embrace-learning.co.uk,Online Eğitim,Kumar / Bahis,0.991,0.0001,heuristic_tranco
+elearninguncovered.com,Online Eğitim,Kumar / Bahis,0.976,0.0001,heuristic_tranco
+machinelearningplus.com,Online Eğitim,Geliştirici Araçları / API,0.979,0.0047,heuristic_tranco
+halturnerradioshow.com,Podcast,Müzik,0.967,0.0037,heuristic_tranco
+storytellingwithsaris.com,Podcast,Blog / Kişisel Yayıncılık,0.934,0.0046,heuristic_tranco
+mantisadnetwork.com,Reklam / Analitik Ağları,Uyuşturucu,0.993,0.0002,heuristic_tranco
+herbalwellnesscenter.com,Sağlık / Tıp,Uyuşturucu,0.993,0.0003,heuristic_tranco
+comparepolicyquotes.com,Bankacılık / Sigorta,Yazılım / Bulut Hizmetleri,0.93,0.0002,heuristic_tranco
+airgunforums.co.uk,Sosyal Ağ / Topluluk,Silah,0.993,0.0,heuristic_tranco
+andhrafriends.com,Sosyal Ağ / Topluluk,Sinema / TV,0.99,0.0001,heuristic_tranco
+aus99forum.com,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.993,0.0009,heuristic_tranco
+basketinforum.com,Sosyal Ağ / Topluluk,Spor Haberleri,0.995,0.0002,heuristic_tranco
+besthostingforums.com,Sosyal Ağ / Topluluk,Hosting / Domain,0.971,0.0021,heuristic_tranco
+blackcircles.com,Sosyal Ağ / Topluluk,E-ticaret / Elektronik,0.903,0.0041,heuristic_tranco
+circle.com,Sosyal Ağ / Topluluk,Kripto Para,0.977,0.0002,heuristic_tranco
+circleback.ai,Sosyal Ağ / Topluluk,Mesajlaşma,0.947,0.0322,heuristic_tranco
+boyfriend.show,Sosyal Ağ / Topluluk,Yetişkin İçerik,0.976,0.0003,heuristic_tranco
+circlesoft.net,Sosyal Ağ / Topluluk,Kitap / E-kitap,0.978,0.0004,heuristic_tranco
+circleone.net.id,Sosyal Ağ / Topluluk,Mesajlaşma,0.975,0.0068,heuristic_tranco
+edsupportforum.com,Sosyal Ağ / Topluluk,Beslenme / Diyet,0.948,0.0021,heuristic_tranco
+friendslookingforbenefits.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.982,0.0049,heuristic_tranco
+friendsofthechoo-tjoe.co.za,Sosyal Ağ / Topluluk,Video Streaming,0.932,0.0015,heuristic_tranco
+meetcircle.co,Sosyal Ağ / Topluluk,Ebeveynlik / Aile,0.976,0.0004,heuristic_tranco
+pewforum.org,Sosyal Ağ / Topluluk,Din / Maneviyat,0.987,0.0002,heuristic_tranco
+redcircle.com,Sosyal Ağ / Topluluk,Podcast,0.993,0.0002,heuristic_tranco
+serviceacademyforums.com,Sosyal Ağ / Topluluk,Askeri / Savunma,0.982,0.0027,heuristic_tranco
+silentcircle.com,Sosyal Ağ / Topluluk,Mesajlaşma,0.971,0.0132,heuristic_tranco
+stockcircle.com,Sosyal Ağ / Topluluk,Yatırım / Borsa,0.988,0.0003,heuristic_tranco
+strangermeetup.com,Sosyal Ağ / Topluluk,Arkadaşlık / Flört,0.962,0.0088,heuristic_tranco
+usmilitariaforum.com,Sosyal Ağ / Topluluk,Askeri / Savunma,0.921,0.0323,heuristic_tranco
+vccircle.com,Sosyal Ağ / Topluluk,Ekonomi Haberleri,0.927,0.0023,heuristic_tranco
+vetfriends.com,Sosyal Ağ / Topluluk,Askeri / Savunma,0.992,0.0002,heuristic_tranco
+virtualsportsnetwork.com,Spor Haberleri,Oyun (Gaming),0.971,0.003,heuristic_tranco
+deepstreamhub.com,Video Streaming,Kumar / Bahis,0.945,0.0002,heuristic_tranco
+bigolive.tv,Video Streaming,Oyun (Gaming),0.964,0.0052,heuristic_tranco
+hilive.tv,Video Streaming,Yetişkin İçerik,0.992,0.0006,heuristic_tranco
+iptvplayerzero.com,Video Streaming,Oyun (Gaming),0.907,0.0328,heuristic_tranco
+j-live.tv,Video Streaming,Mesajlaşma,0.93,0.0002,heuristic_tranco
+madamlive.tv,Video Streaming,Mesajlaşma,0.963,0.0001,heuristic_tranco
+mobiletvshows.site,Video Streaming,Sinema / TV,0.943,0.0363,heuristic_tranco
+newslivetv.com,Video Streaming,Genel / Yerel Haber,0.981,0.0001,heuristic_tranco
+northeastlivetv.com,Video Streaming,Genel / Yerel Haber,0.958,0.0002,heuristic_tranco
+tvshowsace.com,Video Streaming,Magazin / Dedikodu,0.981,0.0015,heuristic_tranco
+tvshowstars.com,Video Streaming,Magazin / Dedikodu,0.985,0.0007,heuristic_tranco
+watch-movies.live,Video Streaming,Sinema / TV,0.989,0.0017,heuristic_tranco
+watch-movies.xyz,Video Streaming,Oyun (Gaming),0.962,0.0024,heuristic_tranco
+wheretowatchmovies.app,Video Streaming,Sinema / TV,0.989,0.0028,heuristic_tranco
+watchpeoplelive.tv,Video Streaming,Magazin / Dedikodu,0.935,0.0009,heuristic_tranco
+heap.io,Yazılım / Bulut Hizmetleri,Reklam / Analitik Ağları,0.978,0.004,llm_search
+pinayvlog.cc,Blog / Kişisel Yayıncılık,Yetişkin İçerik,0.994,0.0001,heuristic_tranco
+tangxinvlog.app,Blog / Kişisel Yayıncılık,Proxy / VPN / Anonimleştirici,0.977,0.0003,heuristic_tranco
+medaboutme.ru,Blog / Kişisel Yayıncılık,Magazin / Dedikodu,0.943,0.0194,heuristic_tranco
+onlinecv.es,Blog / Kişisel Yayıncılık,Kariyer / İş Bulma,0.946,0.0012,heuristic_tranco
+onlinecviceni.cz,Blog / Kişisel Yayıncılık,Fitness / Spor Salonu,0.943,0.0002,heuristic_tranco
