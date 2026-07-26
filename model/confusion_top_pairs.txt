@@ -1,0 +1,32 @@
+EN COK KARISAN KATEGORI CIFTLERI (gercek -> tahmin, adet)
+============================================================
+   19x  Giyim / Moda  ->  E-ticaret / Elektronik
+    9x  Otomotiv / İkinci El  ->  E-ticaret / Elektronik
+    9x  Kariyer / İş Bulma  ->  Phishing
+    8x  Siyaset  ->  Genel / Yerel Haber
+    6x  Korsan İçerik / Warez  ->  Mizah / Eğlenceli İçerik
+    5x  Sağlık / Tıp  ->  Evcil Hayvan / Hayvanlar
+    5x  Restoran / Mekan Rehberi  ->  E-ticaret / Elektronik
+    5x  Phishing  ->  Kariyer / İş Bulma
+    5x  Nefret Söylemi  ->  Siyaset
+    5x  Muhasebe / Vergi  ->  Bankacılık / Sigorta
+    5x  Güzellik / Kozmetik  ->  E-ticaret / Elektronik
+    4x  Sosyal Ağ / Topluluk  ->  Evcil Hayvan / Hayvanlar
+    4x  Sivil Toplum / STK  ->  Sosyal Ağ / Topluluk
+    4x  Restoran / Mekan Rehberi  ->  Evcil Hayvan / Hayvanlar
+    4x  Online Eğitim  ->  Evcil Hayvan / Hayvanlar
+    3x  Uyuşturucu  ->  Phishing
+    3x  Sosyal Ağ / Topluluk  ->  Proxy / VPN / Anonimleştirici
+    3x  Sivil Toplum / STK  ->  Phishing
+    3x  Sivil Toplum / STK  ->  Nefret Söylemi
+    3x  Sivil Toplum / STK  ->  Devlet Kurumları
+    3x  Sağlık / Tıp  ->  Beslenme / Diyet
+    3x  Online Eğitim  ->  Geliştirici Araçları / API
+    3x  Nefret Söylemi  ->  Phishing
+    3x  Nefret Söylemi  ->  Evcil Hayvan / Hayvanlar
+    3x  Muhasebe / Vergi  ->  Siyaset
+    3x  Mizah / Eğlenceli İçerik  ->  Magazin / Dedikodu
+    3x  Kitap / E-kitap  ->  Phishing
+    3x  Beslenme / Diyet  ->  Yemek Tarifleri / Mutfak
+    3x  Arama Motorları  ->  Kütüphane / Referans
+    2x  Yazılım / Bulut Hizmetleri  ->  Sosyal Ağ / Topluluk

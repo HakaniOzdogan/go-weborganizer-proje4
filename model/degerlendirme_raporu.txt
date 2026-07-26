@@ -1,0 +1,88 @@
+XLM-R DEGERLENDIRME RAPORU
+============================================================
+Test seti: 2369 ornek
+XLM-R Test macro F1 : 0.8055
+XLM-R Test micro F1 : 0.8138
+XLM-R Test macro F1 (Phishing haric): 0.8131  -- Phishing ayri model (phishing_detector_v2) ile cozuluyor, ana siniflandirici metrigine dahil edilmiyor
+Baseline (TF-IDF) macro F1: 0.5952  (XLM-R fark: +0.2103)
+
+Dil bazli macro F1:
+  tr: 0.7761 (n=252)
+  en: 0.7795 (n=1715)
+
+Test ornegi 20'den az olan (guvenilmez) kategori: 1
+  Mizah / Eğlenceli İçerik
+
+Ortalama tahmin guveni (softmax max prob): 0.915
+
+Kategori bazli rapor:
+                               precision    recall  f1-score   support
+
+          Genel / Yerel Haber       0.71      0.97      0.82        40
+            Ekonomi Haberleri       0.82      0.82      0.82        40
+               Spor Haberleri       0.91      1.00      0.95        40
+          Teknoloji Haberleri       0.93      0.93      0.93        40
+           Magazin / Dedikodu       0.74      0.93      0.82        40
+    Blog / Kişisel Yayıncılık       0.80      0.80      0.80        40
+                      Siyaset       0.54      0.59      0.56        37
+       E-ticaret / Elektronik       0.39      0.82      0.53        40
+                 Giyim / Moda       1.00      0.38      0.55        40
+                        Emlak       1.00      0.71      0.83        35
+         Otomotiv / İkinci El       0.93      0.70      0.80        40
+     Kupon / İndirim Siteleri       0.86      0.95      0.90        40
+         Bankacılık / Sigorta       0.80      0.97      0.88        40
+              Yatırım / Borsa       0.86      0.93      0.89        40
+                  Kripto Para       1.00      0.95      0.97        40
+             Muhasebe / Vergi       1.00      0.30      0.46        27
+   Kurumsal / Şirket Siteleri       0.97      0.97      0.97        40
+              Video Streaming       0.73      0.75      0.74        40
+                        Müzik       0.97      0.90      0.94        40
+                Oyun (Gaming)       0.75      0.90      0.82        40
+                  Sinema / TV       0.90      0.95      0.93        40
+              Kitap / E-kitap       0.81      0.75      0.78        40
+                      Podcast       0.93      0.97      0.95        40
+         Sosyal Ağ / Topluluk       0.45      0.45      0.45        40
+                   Mesajlaşma       0.93      0.95      0.94        40
+           Arkadaşlık / Flört       0.92      0.85      0.88        40
+           Forum / Soru-Cevap       0.00      0.00      0.00         0
+                Online Eğitim       0.94      0.75      0.83        40
+        Üniversite / Akademik       0.93      1.00      0.96        40
+         Kütüphane / Referans       0.79      0.78      0.78        40
+                  Dil Öğrenme       0.97      0.95      0.96        40
+           Kariyer / İş Bulma       0.62      0.62      0.62        40
+                 Sağlık / Tıp       1.00      0.59      0.74        39
+        Fitness / Spor Salonu       0.95      0.93      0.94        40
+             Beslenme / Diyet       0.86      0.75      0.80        40
+          Güzellik / Kozmetik       0.97      0.82      0.89        40
+            Ebeveynlik / Aile       0.93      0.95      0.94        40
+             Seyahat / Turizm       0.94      0.82      0.88        40
+     Yemek Tarifleri / Mutfak       0.00      0.00      0.00         0
+     Restoran / Mekan Rehberi       0.85      0.48      0.61        23
+     Evcil Hayvan / Hayvanlar       0.49      0.90      0.64        40
+             Devlet Kurumları       0.92      0.85      0.88        40
+            Hukuk / Avukatlık       1.00      0.95      0.97        40
+           Sivil Toplum / STK       1.00      0.42      0.59        38
+              Din / Maneviyat       0.89      0.82      0.86        40
+             Askeri / Savunma       0.90      0.90      0.90        40
+              Yetişkin İçerik       0.87      0.97      0.92        40
+                Kumar / Bahis       0.83      0.97      0.90        40
+                        Alkol       0.95      0.90      0.92        40
+                        Tütün       0.97      0.93      0.95        40
+                        Silah       0.93      0.95      0.94        40
+                   Uyuşturucu       0.94      0.78      0.85        40
+               Nefret Söylemi       0.81      0.53      0.64        40
+                     Phishing       0.36      0.68      0.47        40
+        Korsan İçerik / Warez       0.86      0.62      0.72        40
+Proxy / VPN / Anonimleştirici       0.76      0.93      0.83        40
+   Yazılım / Bulut Hizmetleri       0.83      0.75      0.79        40
+   Geliştirici Araçları / API       0.85      1.00      0.92        40
+             Hosting / Domain       0.92      0.88      0.90        40
+     Reklam / Analitik Ağları       0.97      0.72      0.83        40
+              Arama Motorları       0.93      0.70      0.80        40
+            Webmail / E-posta       1.00      0.82      0.90        40
+                  Hava Durumu       0.00      0.00      0.00         0
+     Mizah / Eğlenceli İçerik       0.09      0.20      0.12        10
+
+                     accuracy                           0.81      2369
+                    macro avg       0.80      0.76      0.77      2369
+                 weighted avg       0.85      0.81      0.82      2369
