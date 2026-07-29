@@ -1,0 +1,44 @@
+# Model agirliklari / checkpoint'ler (GB'larca, GitHub'a uygun degil)
+model/xlmr_model/
+model/xlmr_model_v3_backup/
+model/xlmr_model_v4_backup/
+model/xlmr_model_v5_60cat_backup/
+model/xlmr_model_v5_60cat_backup*/
+model/xlmr_model_v5_backup*
+model/*.safetensors
+model/**/*.safetensors
+model/**/*.pt
+model/**/*.bin
+model/**/optimizer.pt
+model/**/scheduler.pt
+model/**/rng_state.pth
+model/**/scaler.pt
+
+# Egitim/temizlik veri dosyalari (buyuk CSV/JSONL, tekrar uretilebilir)
+model/data/*.csv
+model/data/*.csv.bak
+model/phishing_detector_v2.joblib
+model/data/domain_metadata.csv
+
+# Ham crawl ciktisi ve tarama sonuclari (cok sayida/buyuk dosya, tekrar uretilebilir)
+output/
+sonuclar/
+data/tranco/
+data/ut1/
+data/tr-domains/
+
+# Log / gecici dosyalar
+*.log
+model/train_log_*.txt
+model/confuse_ep1_out.txt
+panel/panel_log.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistem
+.DS_Store
+Thumbs.db
